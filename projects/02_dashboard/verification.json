@@ -1,0 +1,238 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "preserved_source_sales_count",
+      "detail": "200 existing synthetic sales reused; no sales regenerated",
+      "passed": true
+    },
+    {
+      "check": "stable_sale_ids",
+      "detail": "200 distinct assigned sale IDs retain original row provenance",
+      "passed": true
+    },
+    {
+      "check": "unique_skus",
+      "detail": "20 unique source inventory SKUs",
+      "passed": true
+    },
+    {
+      "check": "gross_sales_control",
+      "detail": "Source detail independently sums to AUD9,825.00",
+      "passed": true
+    },
+    {
+      "check": "gross_cogs_control",
+      "detail": "Source detail independently sums to AUD5,895.00",
+      "passed": true
+    },
+    {
+      "check": "source_units_control",
+      "detail": "500 source units sold",
+      "passed": true
+    },
+    {
+      "check": "eight_unique_returns",
+      "detail": "Eight one-unit returns link to eight distinct original transactions",
+      "passed": true
+    },
+    {
+      "check": "return_source_quantity",
+      "detail": "Each original transaction had at least two units",
+      "passed": true
+    },
+    {
+      "check": "no_excess_returns",
+      "detail": "Aggregate returned units do not exceed linked source quantity",
+      "passed": true
+    },
+    {
+      "check": "return_timing",
+      "detail": "Returns occur after sale week and within the four observed weeks",
+      "passed": true
+    },
+    {
+      "check": "refunds_exact_source_price",
+      "detail": "Each refund uses exact linked source unit selling price",
+      "passed": true
+    },
+    {
+      "check": "cost_reversals_exact_source_cost",
+      "detail": "Each cost reversal uses exact linked source unit COGS",
+      "passed": true
+    },
+    {
+      "check": "net_revenue_bridge",
+      "detail": "Gross sales less refunds equals net revenue to the cent",
+      "passed": true
+    },
+    {
+      "check": "net_cogs_bridge",
+      "detail": "Gross COGS less cost reversals equals net COGS to the cent",
+      "passed": true
+    },
+    {
+      "check": "gross_profit_bridge",
+      "detail": "Net revenue less net COGS equals gross profit; operating expenses excluded",
+      "passed": true
+    },
+    {
+      "check": "margin_denominator",
+      "detail": "Gross margin uses matching net revenue denominator",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-001",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-002",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-003",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-004",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-005",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-006",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-007",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-008",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-009",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-010",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-011",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-012",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-013",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-014",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-015",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-016",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-017",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-018",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-019",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_rollforward_DEMO-020",
+      "detail": "Source sold quantity reconciles to transaction detail; opening + receipts - gross sales units + resalable returns = ending stock",
+      "passed": true
+    },
+    {
+      "check": "stock_total_rollforward",
+      "detail": "Aggregate stock bridge reconciles independently",
+      "passed": true
+    },
+    {
+      "check": "one_stock_snapshot",
+      "detail": "Only week-4 closing stock is summarized; snapshots across dates are never added",
+      "passed": true
+    },
+    {
+      "check": "weekly_financial_totals",
+      "detail": "Independent grouped financial amounts reconcile to matching source controls",
+      "passed": true
+    },
+    {
+      "check": "weekly_unit_totals",
+      "detail": "Grouped net unit counts reconcile to 500 sold less eight returned",
+      "passed": true
+    },
+    {
+      "check": "category_financial_totals",
+      "detail": "Independent grouped financial amounts reconcile to matching source controls",
+      "passed": true
+    },
+    {
+      "check": "category_unit_totals",
+      "detail": "Grouped net unit counts reconcile to 500 sold less eight returned",
+      "passed": true
+    },
+    {
+      "check": "descriptive_only",
+      "detail": "No forecast or replenishment recommendations included",
+      "passed": true
+    },
+    {
+      "check": "deterministic_rerun",
+      "detail": "Two independent rebuilds produce identical bytes for all nine data/summary/workbook-input files",
+      "passed": true
+    },
+    {
+      "check": "delivered_csv_reconciliation",
+      "detail": "Delivered CSVs retain 200 sales, eight returns and 20 stock rows; weekly revenue and final stock reconcile",
+      "passed": true
+    },
+    {
+      "check": "preserved_original_bytes",
+      "detail": "Original synthetic source SHA-256 unchanged before and after computation",
+      "passed": true
+    }
+  ],
+  "checks_passed": 46,
+  "checks_total": 46,
+  "synthetic": true
+}

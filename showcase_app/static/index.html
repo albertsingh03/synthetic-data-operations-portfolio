@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Demo | Data & operations showcase</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to demonstration</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#catalogue" aria-label="Demo portfolio, catalogue demonstration"><span class="brand-mark" aria-hidden="true">D</span><span>Demo <span class="wordmark-sub">Data & operations</span></span></a>
+      <div class="header-note"><span class="status-dot" aria-hidden="true"></span>Local showcase<span class="synthetic-badge">SYNTHETIC DATA</span></div>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="intro" aria-labelledby="intro-heading">
+      <div><p class="eyebrow">WORK YOU CAN INSPECT</p><h1 id="intro-heading">Five outcomes. Distinct demonstrations.</h1><p class="intro-copy">Explore clean product records, historical reporting, demand forecasts, captured invoice data and a working mock routing engine. Every result has included source data and reproducible checks.</p></div>
+      <aside class="intro-note"><strong>No client data. No live approvals.</strong><p>The first four views inspect captured pipeline outputs. The routing sandbox executes locally in isolated memory.</p></aside>
+    </section>
+    <nav class="outcome-nav" aria-label="Choose a demonstration" id="outcome-nav">
+      <button class="outcome-card active" data-project="01" aria-pressed="true" aria-controls="project-panel"><span class="outcome-number">01</span><strong>Clean records</strong><span>Product catalogue</span><small id="nav-metric-01">Loading source metrics</small></button>
+      <button class="outcome-card" data-project="02" aria-pressed="false" aria-controls="project-panel"><span class="outcome-number">02</span><strong>Understand performance</strong><span>Retail sales & stock</span><small id="nav-metric-02">Loading source metrics</small></button>
+      <button class="outcome-card" data-project="03" aria-pressed="false" aria-controls="project-panel"><span class="outcome-number">03</span><strong>Forecast demand</strong><span>Service-desk volume</span><small id="nav-metric-03">Loading source metrics</small></button>
+      <button class="outcome-card" data-project="04" aria-pressed="false" aria-controls="project-panel"><span class="outcome-number">04</span><strong>Digitise documents</strong><span>Text-based invoices</span><small id="nav-metric-04">Loading source metrics</small></button>
+      <button class="outcome-card" data-project="05" aria-pressed="false" aria-controls="project-panel"><span class="outcome-number">05</span><strong>Route work</strong><span>Purchase requests</span><small id="nav-metric-05">50-request local sandbox</small></button>
+    </nav>
+    <div id="global-message" class="message" role="status" aria-live="polite" hidden></div>
+    <section id="project-panel" class="project-panel" aria-busy="false" aria-labelledby="project-heading">
+      <div class="loading-state"><span class="loading-dot" aria-hidden="true"></span><p>Loading the included demonstration data…</p></div>
+    </section>
+    <details class="architecture">
+      <summary>How this local showcase works</summary>
+      <div class="architecture-grid"><div><span class="eyebrow">BROWSER</span><h3>Inspect actual data</h3><p>Filters request recorded outputs from the local API. Charts and tables use the returned rows, rather than screenshot stand-ins.</p></div><div><span class="eyebrow">LOOPBACK API</span><h3>Bounded file access</h3><p>Only approved synthetic files and selected source scripts are exposed. No credentials, client files, external services or live account actions are used.</p></div><div><span class="eyebrow">ROUTING ENGINE</span><h3>Disposable sessions</h3><p>Run, interrupt, resume and rerun actual mock requests. State lives in one local process and disappears when that process ends.</p></div></div>
+    </details>
+  </main>
+  <footer class="site-footer"><div class="shell"><p>Prepared for human review. Synthetic results demonstrate methods, not real client performance.</p><p>HTML / CSS / JavaScript · Python loopback API · Included CSVs and source scripts</p></div></footer>
+  <dialog id="code-dialog" aria-labelledby="code-heading"><div class="dialog-header"><div><p class="eyebrow">INCLUDED IMPLEMENTATION</p><h2 id="code-heading">Source code</h2><p id="code-filename" class="muted"></p></div><button type="button" class="button secondary" id="close-code">Close source</button></div><pre class="code-view" tabindex="0"><code id="code-source"></code></pre></dialog>
+</body>
+</html>

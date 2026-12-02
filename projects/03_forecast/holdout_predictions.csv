@@ -1,0 +1,5 @@
+week_start,actual_tickets,last_value_naive,seasonal_naive_52,trend_annual_regression,selected_model,selected_prediction,selected_absolute_error
+2026-09-28,321,310,262,293,trend_annual_regression,293,28
+2026-10-05,328,310,264,298,trend_annual_regression,298,30
+2026-10-12,324,310,253,303,trend_annual_regression,303,21
+2026-10-19,322,310,269,308,trend_annual_regression,308,14

@@ -1,0 +1,808 @@
+raw_row_id,source_id,field,before,after,action,rule_id
+ROW0001,R001,sku, sku-0001 ,SKU-0001,normalize whitespace/case or explicit alias,N02
+ROW0002,R002,sku, sku-0002 ,SKU-0002,normalize whitespace/case or explicit alias,N02
+ROW0003,R003,sku, sku-0003 ,SKU-0003,normalize whitespace/case or explicit alias,N02
+ROW0004,R004,sku, sku-0004 ,SKU-0004,normalize whitespace/case or explicit alias,N02
+ROW0005,R005,sku, sku-0005 ,SKU-0005,normalize whitespace/case or explicit alias,N02
+ROW0006,R006,sku, sku-0006 ,SKU-0006,normalize whitespace/case or explicit alias,N02
+ROW0007,R007,sku, sku-0007 ,SKU-0007,normalize whitespace/case or explicit alias,N02
+ROW0008,R008,sku, sku-0008 ,SKU-0008,normalize whitespace/case or explicit alias,N02
+ROW0009,R009,sku, sku-0009 ,SKU-0009,normalize whitespace/case or explicit alias,N02
+ROW0010,R010,sku, sku-0010 ,SKU-0010,normalize whitespace/case or explicit alias,N02
+ROW0011,R011,cost_aud,AUD $11.50,11.50,parse source-contract AUD amount,N05
+ROW0012,R012,cost_aud,AUD $12.25,12.25,parse source-contract AUD amount,N05
+ROW0013,R013,cost_aud,AUD $13.00,13.00,parse source-contract AUD amount,N05
+ROW0014,R014,cost_aud,AUD $13.75,13.75,parse source-contract AUD amount,N05
+ROW0015,R015,cost_aud,AUD $14.50,14.50,parse source-contract AUD amount,N05
+ROW0016,R016,cost_aud,AUD $15.25,15.25,parse source-contract AUD amount,N05
+ROW0017,R017,cost_aud,AUD $16.00,16.00,parse source-contract AUD amount,N05
+ROW0018,R018,cost_aud,AUD $4.00,4.00,parse source-contract AUD amount,N05
+ROW0021,R021,weight_kg,400 g,0.4 kg,convert explicit g/kg to kilograms,N06
+ROW0022,R022,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0023,R023,weight_kg,600 g,0.6 kg,convert explicit g/kg to kilograms,N06
+ROW0024,R024,weight_kg,700 g,0.7 kg,convert explicit g/kg to kilograms,N06
+ROW0025,R025,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0026,R026,weight_kg,300 g,0.3 kg,convert explicit g/kg to kilograms,N06
+ROW0027,R027,weight_kg,400 g,0.4 kg,convert explicit g/kg to kilograms,N06
+ROW0028,R028,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0029,R029,weight_kg,600 g,0.6 kg,convert explicit g/kg to kilograms,N06
+ROW0030,R030,weight_kg,700 g,0.7 kg,convert explicit g/kg to kilograms,N06
+ROW0031,R031,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0032,R032,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0033,R033,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0034,R034,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0035,R035,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0036,R036,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0037,R037,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0038,R038,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0039,R039,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0040,R040,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0101,R051,record,ROW0101,ROW0051,remove exact repeated source record,D01
+ROW0102,R052,record,ROW0102,ROW0052,remove exact repeated source record,D01
+ROW0103,R053,record,ROW0103,ROW0053,remove exact repeated source record,D01
+ROW0104,R054,record,ROW0104,ROW0054,remove exact repeated source record,D01
+ROW0105,R055,record,ROW0105,ROW0055,remove exact repeated source record,D01
+ROW0106,R056,record,ROW0106,ROW0056,remove exact repeated source record,D01
+ROW0107,R057,record,ROW0107,ROW0057,remove exact repeated source record,D01
+ROW0108,R058,record,ROW0108,ROW0058,remove exact repeated source record,D01
+ROW0109,R059,record,ROW0109,ROW0059,remove exact repeated source record,D01
+ROW0110,R060,record,ROW0110,ROW0060,remove exact repeated source record,D01
+ROW0111,R061,record,ROW0111,ROW0061,remove exact repeated source record,D01
+ROW0112,R062,record,ROW0112,ROW0062,remove exact repeated source record,D01
+ROW0114,E0101,sku, sku-0101 ,SKU-0101,normalize whitespace/case or explicit alias,N02
+ROW0114,E0101,description, Synthetic home product 0101 ,Synthetic home product 0101,normalize whitespace/case or explicit alias,N03
+ROW0114,E0101,category, homeware ,Home,normalize whitespace/case or explicit alias,N04
+ROW0114,E0101,cost_aud,AUD $45.37,45.37,parse source-contract AUD amount,N05
+ROW0114,E0101,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0115,E0102,category,KITCHENWARE,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0116,E0103,category,office,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0117,E0104,category,Storage & Organisation,Storage,normalize whitespace/case or explicit alias,N04
+ROW0117,E0104,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0118,E0105,category, homeware ,Home,normalize whitespace/case or explicit alias,N04
+ROW0119,E0106,category,KITCHENWARE,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0119,E0106,cost_aud,AUD $52.22,52.22,parse source-contract AUD amount,N05
+ROW0120,E0107,category,office,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0120,E0107,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0121,E0108,sku, sku-0108 ,SKU-0108,normalize whitespace/case or explicit alias,N02
+ROW0121,E0108,category,Storage & Organisation,Storage,normalize whitespace/case or explicit alias,N04
+ROW0123,E0110,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0124,E0111,cost_aud,AUD $59.07,59.07,parse source-contract AUD amount,N05
+ROW0125,E0112,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0127,E0114,description, Synthetic kitchen product 0114 ,Synthetic kitchen product 0114,normalize whitespace/case or explicit alias,N03
+ROW0128,E0115,sku, sku-0115 ,SKU-0115,normalize whitespace/case or explicit alias,N02
+ROW0129,E0116,cost_aud,AUD $65.92,65.92,parse source-contract AUD amount,N05
+ROW0129,E0116,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0132,E0119,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0134,,cost_aud,AUD $72.77,72.77,parse source-contract AUD amount,N05
+ROW0135,E0122,sku, sku-0122 ,SKU-0122,normalize whitespace/case or explicit alias,N02
+ROW0135,E0122,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0136,E0123,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0138,E0125,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0139,E0126,cost_aud,AUD $79.62,79.62,parse source-contract AUD amount,N05
+ROW0140,E0127,description, Synthetic stationery product 0127 ,Synthetic stationery product 0127,normalize whitespace/case or explicit alias,N03
+ROW0141,E0128,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0142,E0129,sku, sku-0129 ,SKU-0129,normalize whitespace/case or explicit alias,N02
+ROW0144,E0131,cost_aud,AUD $86.47,86.47,parse source-contract AUD amount,N05
+ROW0144,E0131,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0147,E0134,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0147,E0134,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0149,E0136,sku, sku-0136 ,SKU-0136,normalize whitespace/case or explicit alias,N02
+ROW0149,E0136,cost_aud,AUD $93.32,93.32,parse source-contract AUD amount,N05
+ROW0150,E0137,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0153,E0140,description, Synthetic storage product 0140 ,Synthetic storage product 0140,normalize whitespace/case or explicit alias,N03
+ROW0153,E0140,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0154,E0141,cost_aud,AUD $3.67,3.67,parse source-contract AUD amount,N05
+ROW0156,E0143,sku, sku-0143 ,SKU-0143,normalize whitespace/case or explicit alias,N02
+ROW0156,E0143,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0158,E0145,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0159,E0146,cost_aud,AUD $10.52,10.52,parse source-contract AUD amount,N05
+ROW0159,E0146,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0162,E0149,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0163,E0150,sku, sku-0150 ,SKU-0150,normalize whitespace/case or explicit alias,N02
+ROW0164,E0151,cost_aud,AUD $17.37,17.37,parse source-contract AUD amount,N05
+ROW0165,E0152,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0166,E0153,description, Synthetic home product 0153 ,Synthetic home product 0153,normalize whitespace/case or explicit alias,N03
+ROW0168,E0155,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0169,E0156,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0169,E0156,cost_aud,AUD $24.22,24.22,parse source-contract AUD amount,N05
+ROW0170,E0157,sku, sku-0157 ,SKU-0157,normalize whitespace/case or explicit alias,N02
+ROW0171,E0158,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0174,E0161,cost_aud,AUD $31.07,31.07,parse source-contract AUD amount,N05
+ROW0174,E0161,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0177,E0164,sku, sku-0164 ,SKU-0164,normalize whitespace/case or explicit alias,N02
+ROW0177,E0164,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0179,E0166,description, Synthetic kitchen product 0166 ,Synthetic kitchen product 0166,normalize whitespace/case or explicit alias,N03
+ROW0179,E0166,cost_aud,AUD $37.92,37.92,parse source-contract AUD amount,N05
+ROW0180,E0167,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0180,E0167,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0183,E0170,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0184,E0171,sku, sku-0171 ,SKU-0171,normalize whitespace/case or explicit alias,N02
+ROW0184,E0171,cost_aud,AUD $44.77,44.77,parse source-contract AUD amount,N05
+ROW0186,E0173,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0189,E0176,cost_aud,AUD $51.62,51.62,parse source-contract AUD amount,N05
+ROW0189,E0176,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0191,E0178,sku, sku-0178 ,SKU-0178,normalize whitespace/case or explicit alias,N02
+ROW0191,E0178,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0192,E0179,description, Synthetic stationery product 0179 ,Synthetic stationery product 0179,normalize whitespace/case or explicit alias,N03
+ROW0192,E0179,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0194,E0181,cost_aud,AUD $58.47,58.47,parse source-contract AUD amount,N05
+ROW0195,E0182,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0198,E0185,sku, sku-0185 ,SKU-0185,normalize whitespace/case or explicit alias,N02
+ROW0198,E0185,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0199,E0186,cost_aud,AUD $65.32,65.32,parse source-contract AUD amount,N05
+ROW0201,E0188,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0202,E0189,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0204,E0191,cost_aud,AUD $72.17,72.17,parse source-contract AUD amount,N05
+ROW0204,E0191,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0205,E0192,sku, sku-0192 ,SKU-0192,normalize whitespace/case or explicit alias,N02
+ROW0205,E0192,description, Synthetic storage product 0192 ,Synthetic storage product 0192,normalize whitespace/case or explicit alias,N03
+ROW0207,E0194,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0209,E0196,cost_aud,AUD $79.02,79.02,parse source-contract AUD amount,N05
+ROW0210,E0197,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0212,E0199,sku, sku-0199 ,SKU-0199,normalize whitespace/case or explicit alias,N02
+ROW0213,E0200,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0213,E0200,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0214,E0201,cost_aud,AUD $85.87,85.87,parse source-contract AUD amount,N05
+ROW0216,E0203,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0218,E0205,description, Synthetic home product 0205 ,Synthetic home product 0205,normalize whitespace/case or explicit alias,N03
+ROW0219,E0206,sku, sku-0206 ,SKU-0206,normalize whitespace/case or explicit alias,N02
+ROW0219,E0206,cost_aud,AUD $92.72,92.72,parse source-contract AUD amount,N05
+ROW0219,E0206,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0222,E0209,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0224,E0211,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0224,E0211,cost_aud,AUD $99.57,99.57,parse source-contract AUD amount,N05
+ROW0225,E0212,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0226,E0213,sku, sku-0213 ,SKU-0213,normalize whitespace/case or explicit alias,N02
+ROW0228,E0215,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0229,E0216,cost_aud,AUD $9.92,9.92,parse source-contract AUD amount,N05
+ROW0231,E0218,description, Synthetic kitchen product 0218 ,Synthetic kitchen product 0218,normalize whitespace/case or explicit alias,N03
+ROW0231,E0218,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0233,E0220,sku, sku-0220 ,SKU-0220,normalize whitespace/case or explicit alias,N02
+ROW0234,E0221,cost_aud,AUD $16.77,16.77,parse source-contract AUD amount,N05
+ROW0234,E0221,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0235,E0222,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0237,E0224,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0239,E0226,cost_aud,AUD $23.62,23.62,parse source-contract AUD amount,N05
+ROW0240,E0227,sku, sku-0227 ,SKU-0227,normalize whitespace/case or explicit alias,N02
+ROW0240,E0227,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0243,E0230,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0244,E0231,description, Synthetic stationery product 0231 ,Synthetic stationery product 0231,normalize whitespace/case or explicit alias,N03
+ROW0244,E0231,cost_aud,AUD $30.47,30.47,parse source-contract AUD amount,N05
+ROW0246,E0233,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0246,E0233,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0247,E0234,sku, sku-0234 ,SKU-0234,normalize whitespace/case or explicit alias,N02
+ROW0249,E0236,cost_aud,AUD $37.32,37.32,parse source-contract AUD amount,N05
+ROW0249,E0236,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0252,E0239,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0254,E0241,sku, sku-0241 ,SKU-0241,normalize whitespace/case or explicit alias,N02
+ROW0254,E0241,cost_aud,AUD $44.17,44.17,parse source-contract AUD amount,N05
+ROW0255,E0242,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0257,E0244,description, Synthetic storage product 0244 ,Synthetic storage product 0244,normalize whitespace/case or explicit alias,N03
+ROW0257,E0244,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0258,E0245,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0259,E0246,cost_aud,AUD $51.02,51.02,parse source-contract AUD amount,N05
+ROW0261,E0248,sku, sku-0248 ,SKU-0248,normalize whitespace/case or explicit alias,N02
+ROW0261,E0248,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0264,E0251,cost_aud,AUD $57.87,57.87,parse source-contract AUD amount,N05
+ROW0264,E0251,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0267,E0254,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0268,E0255,sku, sku-0255 ,SKU-0255,normalize whitespace/case or explicit alias,N02
+ROW0268,E0255,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0269,E0256,cost_aud,AUD $64.72,64.72,parse source-contract AUD amount,N05
+ROW0270,E0257,description, Synthetic home product 0257 ,Synthetic home product 0257,normalize whitespace/case or explicit alias,N03
+ROW0270,E0257,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0273,E0260,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0274,E0261,cost_aud,AUD $71.57,71.57,parse source-contract AUD amount,N05
+ROW0275,E0262,sku, sku-0262 ,SKU-0262,normalize whitespace/case or explicit alias,N02
+ROW0276,E0263,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0279,E0266,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0279,E0266,cost_aud,AUD $78.42,78.42,parse source-contract AUD amount,N05
+ROW0279,E0266,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0282,E0269,sku, sku-0269 ,SKU-0269,normalize whitespace/case or explicit alias,N02
+ROW0282,E0269,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0283,E0270,description, Synthetic kitchen product 0270 ,Synthetic kitchen product 0270,normalize whitespace/case or explicit alias,N03
+ROW0284,E0271,cost_aud,AUD $85.27,85.27,parse source-contract AUD amount,N05
+ROW0285,E0272,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0288,E0275,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0289,E0276,sku, sku-0276 ,SKU-0276,normalize whitespace/case or explicit alias,N02
+ROW0289,E0276,cost_aud,AUD $92.12,92.12,parse source-contract AUD amount,N05
+ROW0290,E0277,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0291,E0278,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0294,E0281,cost_aud,AUD $98.97,98.97,parse source-contract AUD amount,N05
+ROW0294,E0281,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0296,E0283,sku, sku-0283 ,SKU-0283,normalize whitespace/case or explicit alias,N02
+ROW0296,E0283,description, Synthetic stationery product 0283 ,Synthetic stationery product 0283,normalize whitespace/case or explicit alias,N03
+ROW0297,E0284,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0299,E0286,cost_aud,AUD $9.32,9.32,parse source-contract AUD amount,N05
+ROW0300,E0287,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0301,E0288,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0303,E0290,sku, sku-0290 ,SKU-0290,normalize whitespace/case or explicit alias,N02
+ROW0303,E0290,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0304,E0291,cost_aud,AUD $16.17,16.17,parse source-contract AUD amount,N05
+ROW0306,E0293,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0309,E0296,description, Synthetic storage product 0296 ,Synthetic storage product 0296,normalize whitespace/case or explicit alias,N03
+ROW0309,E0296,cost_aud,AUD $23.02,23.02,parse source-contract AUD amount,N05
+ROW0309,E0296,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0310,E0297,sku, sku-0297 ,SKU-0297,normalize whitespace/case or explicit alias,N02
+ROW0312,E0299,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0312,E0299,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0314,E0301,cost_aud,AUD $29.87,29.87,parse source-contract AUD amount,N05
+ROW0315,E0302,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0317,E0304,sku, sku-0304 ,SKU-0304,normalize whitespace/case or explicit alias,N02
+ROW0318,E0305,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0319,E0306,cost_aud,AUD $36.72,36.72,parse source-contract AUD amount,N05
+ROW0321,E0308,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0322,E0309,description, Synthetic home product 0309 ,Synthetic home product 0309,normalize whitespace/case or explicit alias,N03
+ROW0323,E0310,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0324,E0311,sku, sku-0311 ,SKU-0311,normalize whitespace/case or explicit alias,N02
+ROW0324,E0311,cost_aud,AUD $43.57,43.57,parse source-contract AUD amount,N05
+ROW0324,E0311,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0327,E0314,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0329,E0316,cost_aud,AUD $50.42,50.42,parse source-contract AUD amount,N05
+ROW0330,E0317,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0331,E0318,sku, sku-0318 ,SKU-0318,normalize whitespace/case or explicit alias,N02
+ROW0333,E0320,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0334,E0321,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0334,E0321,cost_aud,AUD $57.27,57.27,parse source-contract AUD amount,N05
+ROW0335,E0322,description, Synthetic kitchen product 0322 ,Synthetic kitchen product 0322,normalize whitespace/case or explicit alias,N03
+ROW0336,E0323,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0338,E0325,sku, sku-0325 ,SKU-0325,normalize whitespace/case or explicit alias,N02
+ROW0339,E0326,cost_aud,AUD $64.12,64.12,parse source-contract AUD amount,N05
+ROW0339,E0326,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0342,E0329,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0344,E0331,cost_aud,AUD $70.97,70.97,parse source-contract AUD amount,N05
+ROW0345,E0332,sku, sku-0332 ,SKU-0332,normalize whitespace/case or explicit alias,N02
+ROW0345,E0332,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0345,E0332,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0348,E0335,description, Synthetic stationery product 0335 ,Synthetic stationery product 0335,normalize whitespace/case or explicit alias,N03
+ROW0348,E0335,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0349,E0336,cost_aud,AUD $77.82,77.82,parse source-contract AUD amount,N05
+ROW0351,E0338,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0352,E0339,sku, sku-0339 ,SKU-0339,normalize whitespace/case or explicit alias,N02
+ROW0354,E0341,cost_aud,AUD $84.67,84.67,parse source-contract AUD amount,N05
+ROW0354,E0341,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0356,E0343,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0357,E0344,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0359,E0346,sku, sku-0346 ,SKU-0346,normalize whitespace/case or explicit alias,N02
+ROW0359,E0346,cost_aud,AUD $91.52,91.52,parse source-contract AUD amount,N05
+ROW0360,E0347,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0361,E0348,description, Synthetic storage product 0348 ,Synthetic storage product 0348,normalize whitespace/case or explicit alias,N03
+ROW0363,E0350,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0364,E0351,cost_aud,AUD $98.37,98.37,parse source-contract AUD amount,N05
+ROW0366,E0353,sku, sku-0353 ,SKU-0353,normalize whitespace/case or explicit alias,N02
+ROW0366,E0353,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0367,E0354,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0369,E0356,cost_aud,AUD $8.72,8.72,parse source-contract AUD amount,N05
+ROW0369,E0356,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0372,E0359,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0373,E0360,sku, sku-0360 ,SKU-0360,normalize whitespace/case or explicit alias,N02
+ROW0374,E0361,description, Synthetic home product 0361 ,Synthetic home product 0361,normalize whitespace/case or explicit alias,N03
+ROW0374,E0361,cost_aud,AUD $15.57,15.57,parse source-contract AUD amount,N05
+ROW0375,E0362,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0378,E0365,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0378,E0365,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0379,E0366,cost_aud,AUD $22.42,22.42,parse source-contract AUD amount,N05
+ROW0380,E0367,sku, sku-0367 ,SKU-0367,normalize whitespace/case or explicit alias,N02
+ROW0381,E0368,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0384,E0371,cost_aud,AUD $29.27,29.27,parse source-contract AUD amount,N05
+ROW0384,E0371,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0387,E0374,sku, sku-0374 ,SKU-0374,normalize whitespace/case or explicit alias,N02
+ROW0387,E0374,description, Synthetic kitchen product 0374 ,Synthetic kitchen product 0374,normalize whitespace/case or explicit alias,N03
+ROW0387,E0374,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0389,E0376,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0389,E0376,cost_aud,AUD $36.12,36.12,parse source-contract AUD amount,N05
+ROW0390,E0377,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0393,E0380,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0394,E0381,sku, sku-0381 ,SKU-0381,normalize whitespace/case or explicit alias,N02
+ROW0394,E0381,cost_aud,AUD $42.97,42.97,parse source-contract AUD amount,N05
+ROW0396,E0383,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0399,E0386,cost_aud,AUD $49.82,49.82,parse source-contract AUD amount,N05
+ROW0399,E0386,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0400,E0387,description, Synthetic stationery product 0387 ,Synthetic stationery product 0387,normalize whitespace/case or explicit alias,N03
+ROW0400,E0387,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0401,E0388,sku, sku-0388 ,SKU-0388,normalize whitespace/case or explicit alias,N02
+ROW0402,E0389,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0404,E0391,cost_aud,AUD $56.67,56.67,parse source-contract AUD amount,N05
+ROW0405,E0392,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0408,E0395,sku, sku-0395 ,SKU-0395,normalize whitespace/case or explicit alias,N02
+ROW0408,E0395,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0409,E0396,cost_aud,AUD $63.52,63.52,parse source-contract AUD amount,N05
+ROW0411,E0398,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0411,E0398,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0413,E0400,description, Synthetic storage product 0400 ,Synthetic storage product 0400,normalize whitespace/case or explicit alias,N03
+ROW0414,E0401,cost_aud,AUD $70.37,70.37,parse source-contract AUD amount,N05
+ROW0414,E0401,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0415,E0402,sku, sku-0402 ,SKU-0402,normalize whitespace/case or explicit alias,N02
+ROW0417,E0404,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0419,E0406,cost_aud,AUD $77.22,77.22,parse source-contract AUD amount,N05
+ROW0420,E0407,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0422,E0409,sku, sku-0409 ,SKU-0409,normalize whitespace/case or explicit alias,N02
+ROW0422,E0409,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0423,E0410,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0424,E0411,cost_aud,AUD $84.07,84.07,parse source-contract AUD amount,N05
+ROW0426,E0413,description, Synthetic home product 0413 ,Synthetic home product 0413,normalize whitespace/case or explicit alias,N03
+ROW0426,E0413,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0429,E0416,sku, sku-0416 ,SKU-0416,normalize whitespace/case or explicit alias,N02
+ROW0429,E0416,cost_aud,AUD $90.92,90.92,parse source-contract AUD amount,N05
+ROW0429,E0416,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0432,E0419,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0433,E0420,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0434,E0421,cost_aud,AUD $97.77,97.77,parse source-contract AUD amount,N05
+ROW0435,E0422,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0436,E0423,sku, sku-0423 ,SKU-0423,normalize whitespace/case or explicit alias,N02
+ROW0438,E0425,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0439,E0426,description, Synthetic kitchen product 0426 ,Synthetic kitchen product 0426,normalize whitespace/case or explicit alias,N03
+ROW0439,E0426,cost_aud,AUD $8.12,8.12,parse source-contract AUD amount,N05
+ROW0441,E0428,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0443,E0430,sku, sku-0430 ,SKU-0430,normalize whitespace/case or explicit alias,N02
+ROW0444,E0431,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0444,E0431,cost_aud,AUD $14.97,14.97,parse source-contract AUD amount,N05
+ROW0444,E0431,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0447,E0434,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0449,E0436,cost_aud,AUD $21.82,21.82,parse source-contract AUD amount,N05
+ROW0450,E0437,sku, sku-0437 ,SKU-0437,normalize whitespace/case or explicit alias,N02
+ROW0450,E0437,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0452,E0439,description, Synthetic stationery product 0439 ,Synthetic stationery product 0439,normalize whitespace/case or explicit alias,N03
+ROW0453,E0440,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0454,E0441,cost_aud,AUD $28.67,28.67,parse source-contract AUD amount,N05
+ROW0455,E0442,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0456,E0443,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0457,E0444,sku, sku-0444 ,SKU-0444,normalize whitespace/case or explicit alias,N02
+ROW0459,E0446,cost_aud,AUD $35.52,35.52,parse source-contract AUD amount,N05
+ROW0459,E0446,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0462,E0449,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0464,E0451,sku, sku-0451 ,SKU-0451,normalize whitespace/case or explicit alias,N02
+ROW0464,E0451,cost_aud,AUD $42.37,42.37,parse source-contract AUD amount,N05
+ROW0465,E0452,description, Synthetic storage product 0452 ,Synthetic storage product 0452,normalize whitespace/case or explicit alias,N03
+ROW0465,E0452,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0466,E0453,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0468,E0455,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0469,E0456,cost_aud,AUD $49.22,49.22,parse source-contract AUD amount,N05
+ROW0471,E0458,sku, sku-0458 ,SKU-0458,normalize whitespace/case or explicit alias,N02
+ROW0471,E0458,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0474,E0461,cost_aud,AUD $56.07,56.07,parse source-contract AUD amount,N05
+ROW0474,E0461,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0477,E0464,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0477,E0464,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0478,E0465,sku, sku-0465 ,SKU-0465,normalize whitespace/case or explicit alias,N02
+ROW0478,E0465,description, Synthetic home product 0465 ,Synthetic home product 0465,normalize whitespace/case or explicit alias,N03
+ROW0479,E0466,cost_aud,AUD $62.92,62.92,parse source-contract AUD amount,N05
+ROW0480,E0467,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0483,E0470,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0484,E0471,cost_aud,AUD $69.77,69.77,parse source-contract AUD amount,N05
+ROW0485,E0472,sku, sku-0472 ,SKU-0472,normalize whitespace/case or explicit alias,N02
+ROW0486,E0473,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0488,E0475,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0489,E0476,cost_aud,AUD $76.62,76.62,parse source-contract AUD amount,N05
+ROW0489,E0476,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0491,E0478,description, Synthetic kitchen product 0478 ,Synthetic kitchen product 0478,normalize whitespace/case or explicit alias,N03
+ROW0492,E0479,sku, sku-0479 ,SKU-0479,normalize whitespace/case or explicit alias,N02
+ROW0492,E0479,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0494,E0481,cost_aud,AUD $83.47,83.47,parse source-contract AUD amount,N05
+ROW0495,E0482,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0498,E0485,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0499,E0486,sku, sku-0486 ,SKU-0486,normalize whitespace/case or explicit alias,N02
+ROW0499,E0486,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0499,E0486,cost_aud,AUD $90.32,90.32,parse source-contract AUD amount,N05
+ROW0501,E0488,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0504,E0491,description, Synthetic stationery product 0491 ,Synthetic stationery product 0491,normalize whitespace/case or explicit alias,N03
+ROW0504,E0491,cost_aud,AUD $97.17,97.17,parse source-contract AUD amount,N05
+ROW0504,E0491,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0506,E0493,sku, sku-0493 ,SKU-0493,normalize whitespace/case or explicit alias,N02
+ROW0507,E0494,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0509,E0496,cost_aud,AUD $7.52,7.52,parse source-contract AUD amount,N05
+ROW0510,E0497,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0510,E0497,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0513,E0500,sku, sku-0500 ,SKU-0500,normalize whitespace/case or explicit alias,N02
+ROW0513,E0500,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0514,E0501,cost_aud,AUD $14.37,14.37,parse source-contract AUD amount,N05
+ROW0516,E0503,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0517,E0504,description, Synthetic storage product 0504 ,Synthetic storage product 0504,normalize whitespace/case or explicit alias,N03
+ROW0519,E0506,cost_aud,AUD $21.22,21.22,parse source-contract AUD amount,N05
+ROW0519,E0506,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0520,E0507,sku, sku-0507 ,SKU-0507,normalize whitespace/case or explicit alias,N02
+ROW0521,E0508,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0522,E0509,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0524,E0511,cost_aud,AUD $28.07,28.07,parse source-contract AUD amount,N05
+ROW0525,E0512,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0527,E0514,sku, sku-0514 ,SKU-0514,normalize whitespace/case or explicit alias,N02
+ROW0528,E0515,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0529,E0516,cost_aud,AUD $34.92,34.92,parse source-contract AUD amount,N05
+ROW0530,E0517,description, Synthetic home product 0517 ,Synthetic home product 0517,normalize whitespace/case or explicit alias,N03
+ROW0531,E0518,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0532,E0519,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0534,E0521,sku, sku-0521 ,SKU-0521,normalize whitespace/case or explicit alias,N02
+ROW0534,E0521,cost_aud,AUD $41.77,41.77,parse source-contract AUD amount,N05
+ROW0534,E0521,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0537,E0524,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0539,E0526,cost_aud,AUD $48.62,48.62,parse source-contract AUD amount,N05
+ROW0540,E0527,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0541,E0528,sku, sku-0528 ,SKU-0528,normalize whitespace/case or explicit alias,N02
+ROW0543,E0530,description, Synthetic kitchen product 0530 ,Synthetic kitchen product 0530,normalize whitespace/case or explicit alias,N03
+ROW0543,E0530,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0543,E0530,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0544,E0531,cost_aud,AUD $55.47,55.47,parse source-contract AUD amount,N05
+ROW0546,E0533,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0548,E0535,sku, sku-0535 ,SKU-0535,normalize whitespace/case or explicit alias,N02
+ROW0549,E0536,cost_aud,AUD $62.32,62.32,parse source-contract AUD amount,N05
+ROW0549,E0536,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0552,E0539,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0554,E0541,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0554,E0541,cost_aud,AUD $69.17,69.17,parse source-contract AUD amount,N05
+ROW0555,E0542,sku, sku-0542 ,SKU-0542,normalize whitespace/case or explicit alias,N02
+ROW0555,E0542,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0556,E0543,description, Synthetic stationery product 0543 ,Synthetic stationery product 0543,normalize whitespace/case or explicit alias,N03
+ROW0558,E0545,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0559,E0546,cost_aud,AUD $76.02,76.02,parse source-contract AUD amount,N05
+ROW0561,E0548,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0562,E0549,sku, sku-0549 ,SKU-0549,normalize whitespace/case or explicit alias,N02
+ROW0564,E0551,cost_aud,AUD $82.87,82.87,parse source-contract AUD amount,N05
+ROW0564,E0551,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0565,E0552,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0567,E0554,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0569,E0556,sku, sku-0556 ,SKU-0556,normalize whitespace/case or explicit alias,N02
+ROW0569,E0556,description, Synthetic storage product 0556 ,Synthetic storage product 0556,normalize whitespace/case or explicit alias,N03
+ROW0569,E0556,cost_aud,AUD $89.72,89.72,parse source-contract AUD amount,N05
+ROW0570,E0557,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0573,E0560,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0574,E0561,cost_aud,AUD $96.57,96.57,parse source-contract AUD amount,N05
+ROW0576,E0563,sku, sku-0563 ,SKU-0563,normalize whitespace/case or explicit alias,N02
+ROW0576,E0563,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0576,E0563,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0579,E0566,cost_aud,AUD $6.92,6.92,parse source-contract AUD amount,N05
+ROW0579,E0566,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0582,E0569,description, Synthetic home product 0569 ,Synthetic home product 0569,normalize whitespace/case or explicit alias,N03
+ROW0582,E0569,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0583,E0570,sku, sku-0570 ,SKU-0570,normalize whitespace/case or explicit alias,N02
+ROW0584,E0571,cost_aud,AUD $13.77,13.77,parse source-contract AUD amount,N05
+ROW0585,E0572,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0587,E0574,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0588,E0575,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0589,E0576,cost_aud,AUD $20.62,20.62,parse source-contract AUD amount,N05
+ROW0590,E0577,sku, sku-0577 ,SKU-0577,normalize whitespace/case or explicit alias,N02
+ROW0591,E0578,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0594,E0581,cost_aud,AUD $27.47,27.47,parse source-contract AUD amount,N05
+ROW0594,E0581,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0595,E0582,description, Synthetic kitchen product 0582 ,Synthetic kitchen product 0582,normalize whitespace/case or explicit alias,N03
+ROW0597,E0584,sku, sku-0584 ,SKU-0584,normalize whitespace/case or explicit alias,N02
+ROW0597,E0584,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0598,E0585,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0599,E0586,cost_aud,AUD $34.32,34.32,parse source-contract AUD amount,N05
+ROW0600,E0587,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0603,E0590,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0604,E0591,sku, sku-0591 ,SKU-0591,normalize whitespace/case or explicit alias,N02
+ROW0604,E0591,cost_aud,AUD $41.17,41.17,parse source-contract AUD amount,N05
+ROW0606,E0593,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0608,E0595,description, Synthetic stationery product 0595 ,Synthetic stationery product 0595,normalize whitespace/case or explicit alias,N03
+ROW0609,E0596,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0609,E0596,cost_aud,AUD $48.02,48.02,parse source-contract AUD amount,N05
+ROW0609,E0596,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0611,E0598,sku, sku-0598 ,SKU-0598,normalize whitespace/case or explicit alias,N02
+ROW0612,E0599,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0614,E0601,cost_aud,AUD $54.87,54.87,parse source-contract AUD amount,N05
+ROW0615,E0602,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0618,E0605,sku, sku-0605 ,SKU-0605,normalize whitespace/case or explicit alias,N02
+ROW0618,E0605,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0619,E0606,cost_aud,AUD $61.72,61.72,parse source-contract AUD amount,N05
+ROW0620,E0607,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0621,E0608,description, Synthetic storage product 0608 ,Synthetic storage product 0608,normalize whitespace/case or explicit alias,N03
+ROW0621,E0608,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0624,E0611,cost_aud,AUD $68.57,68.57,parse source-contract AUD amount,N05
+ROW0624,E0611,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0625,E0612,sku, sku-0612 ,SKU-0612,normalize whitespace/case or explicit alias,N02
+ROW0627,E0614,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0629,E0616,cost_aud,AUD $75.42,75.42,parse source-contract AUD amount,N05
+ROW0630,E0617,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0631,E0618,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0632,E0619,sku, sku-0619 ,SKU-0619,normalize whitespace/case or explicit alias,N02
+ROW0633,E0620,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0634,E0621,description, Synthetic home product 0621 ,Synthetic home product 0621,normalize whitespace/case or explicit alias,N03
+ROW0634,E0621,cost_aud,AUD $82.27,82.27,parse source-contract AUD amount,N05
+ROW0636,E0623,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0639,E0626,sku, sku-0626 ,SKU-0626,normalize whitespace/case or explicit alias,N02
+ROW0639,E0626,cost_aud,AUD $89.12,89.12,parse source-contract AUD amount,N05
+ROW0639,E0626,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0642,E0629,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0642,E0629,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0644,E0631,cost_aud,AUD $95.97,95.97,parse source-contract AUD amount,N05
+ROW0645,E0632,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0646,E0633,sku, sku-0633 ,SKU-0633,normalize whitespace/case or explicit alias,N02
+ROW0647,E0634,description, Synthetic kitchen product 0634 ,Synthetic kitchen product 0634,normalize whitespace/case or explicit alias,N03
+ROW0648,E0635,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0649,E0636,cost_aud,AUD $6.32,6.32,parse source-contract AUD amount,N05
+ROW0651,E0638,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0653,E0640,sku, sku-0640 ,SKU-0640,normalize whitespace/case or explicit alias,N02
+ROW0653,E0640,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0654,E0641,cost_aud,AUD $13.17,13.17,parse source-contract AUD amount,N05
+ROW0654,E0641,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0657,E0644,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0659,E0646,cost_aud,AUD $20.02,20.02,parse source-contract AUD amount,N05
+ROW0660,E0647,sku, sku-0647 ,SKU-0647,normalize whitespace/case or explicit alias,N02
+ROW0660,E0647,description, Synthetic stationery product 0647 ,Synthetic stationery product 0647,normalize whitespace/case or explicit alias,N03
+ROW0660,E0647,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0663,E0650,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0664,E0651,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0664,E0651,cost_aud,AUD $26.87,26.87,parse source-contract AUD amount,N05
+ROW0666,E0653,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0667,E0654,sku, sku-0654 ,SKU-0654,normalize whitespace/case or explicit alias,N02
+ROW0669,E0656,cost_aud,AUD $33.72,33.72,parse source-contract AUD amount,N05
+ROW0669,E0656,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0672,E0659,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0673,E0660,description, Synthetic storage product 0660 ,Synthetic storage product 0660,normalize whitespace/case or explicit alias,N03
+ROW0674,E0661,sku, sku-0661 ,SKU-0661,normalize whitespace/case or explicit alias,N02
+ROW0674,E0661,cost_aud,AUD $40.57,40.57,parse source-contract AUD amount,N05
+ROW0675,E0662,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0675,E0662,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0678,E0665,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0679,E0666,cost_aud,AUD $47.42,47.42,parse source-contract AUD amount,N05
+ROW0681,E0668,sku, sku-0668 ,SKU-0668,normalize whitespace/case or explicit alias,N02
+ROW0681,E0668,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0684,E0671,cost_aud,AUD $54.27,54.27,parse source-contract AUD amount,N05
+ROW0684,E0671,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0686,E0673,description, Synthetic home product 0673 ,Synthetic home product 0673,normalize whitespace/case or explicit alias,N03
+ROW0686,E0673,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0687,E0674,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0688,E0675,sku, sku-0675 ,SKU-0675,normalize whitespace/case or explicit alias,N02
+ROW0689,E0676,cost_aud,AUD $61.12,61.12,parse source-contract AUD amount,N05
+ROW0690,E0677,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0693,E0680,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0694,E0681,cost_aud,AUD $67.97,67.97,parse source-contract AUD amount,N05
+ROW0695,E0682,sku, sku-0682 ,SKU-0682,normalize whitespace/case or explicit alias,N02
+ROW0696,E0683,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0697,E0684,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0699,E0686,description, Synthetic kitchen product 0686 ,Synthetic kitchen product 0686,normalize whitespace/case or explicit alias,N03
+ROW0699,E0686,cost_aud,AUD $74.82,74.82,parse source-contract AUD amount,N05
+ROW0699,E0686,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0702,E0689,sku, sku-0689 ,SKU-0689,normalize whitespace/case or explicit alias,N02
+ROW0702,E0689,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0704,E0691,cost_aud,AUD $81.67,81.67,parse source-contract AUD amount,N05
+ROW0705,E0692,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0708,E0695,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0708,E0695,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0709,E0696,sku, sku-0696 ,SKU-0696,normalize whitespace/case or explicit alias,N02
+ROW0709,E0696,cost_aud,AUD $88.52,88.52,parse source-contract AUD amount,N05
+ROW0711,E0698,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0712,E0699,description, Synthetic stationery product 0699 ,Synthetic stationery product 0699,normalize whitespace/case or explicit alias,N03
+ROW0714,E0701,cost_aud,AUD $95.37,95.37,parse source-contract AUD amount,N05
+ROW0714,E0701,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0716,E0703,sku, sku-0703 ,SKU-0703,normalize whitespace/case or explicit alias,N02
+ROW0717,E0704,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0719,E0706,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0719,E0706,cost_aud,AUD $5.72,5.72,parse source-contract AUD amount,N05
+ROW0720,E0707,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0723,E0710,sku, sku-0710 ,SKU-0710,normalize whitespace/case or explicit alias,N02
+ROW0723,E0710,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0724,E0711,cost_aud,AUD $12.57,12.57,parse source-contract AUD amount,N05
+ROW0725,E0712,description, Synthetic storage product 0712 ,Synthetic storage product 0712,normalize whitespace/case or explicit alias,N03
+ROW0726,E0713,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0729,E0716,cost_aud,AUD $19.42,19.42,parse source-contract AUD amount,N05
+ROW0729,E0716,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0730,E0717,sku, sku-0717 ,SKU-0717,normalize whitespace/case or explicit alias,N02
+ROW0730,E0717,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0732,E0719,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0734,E0721,cost_aud,AUD $26.27,26.27,parse source-contract AUD amount,N05
+ROW0735,E0722,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0737,E0724,sku, sku-0724 ,SKU-0724,normalize whitespace/case or explicit alias,N02
+ROW0738,E0725,description, Synthetic home product 0725 ,Synthetic home product 0725,normalize whitespace/case or explicit alias,N03
+ROW0738,E0725,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0739,E0726,cost_aud,AUD $33.12,33.12,parse source-contract AUD amount,N05
+ROW0741,E0728,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0741,E0728,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0744,E0731,sku, sku-0731 ,SKU-0731,normalize whitespace/case or explicit alias,N02
+ROW0744,E0731,cost_aud,AUD $39.97,39.97,parse source-contract AUD amount,N05
+ROW0744,E0731,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0747,E0734,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0749,E0736,cost_aud,AUD $46.82,46.82,parse source-contract AUD amount,N05
+ROW0750,E0737,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0751,E0738,sku, sku-0738 ,SKU-0738,normalize whitespace/case or explicit alias,N02
+ROW0751,E0738,description, Synthetic kitchen product 0738 ,Synthetic kitchen product 0738,normalize whitespace/case or explicit alias,N03
+ROW0752,E0739,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0753,E0740,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0754,E0741,cost_aud,AUD $53.67,53.67,parse source-contract AUD amount,N05
+ROW0756,E0743,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0758,E0745,sku, sku-0745 ,SKU-0745,normalize whitespace/case or explicit alias,N02
+ROW0759,E0746,cost_aud,AUD $60.52,60.52,parse source-contract AUD amount,N05
+ROW0759,E0746,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0762,E0749,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0763,E0750,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0764,E0751,description, Synthetic stationery product 0751 ,Synthetic stationery product 0751,normalize whitespace/case or explicit alias,N03
+ROW0764,E0751,cost_aud,AUD $67.37,67.37,parse source-contract AUD amount,N05
+ROW0765,E0752,sku, sku-0752 ,SKU-0752,normalize whitespace/case or explicit alias,N02
+ROW0765,E0752,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0768,E0755,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0769,E0756,cost_aud,AUD $74.22,74.22,parse source-contract AUD amount,N05
+ROW0771,E0758,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0772,E0759,sku, sku-0759 ,SKU-0759,normalize whitespace/case or explicit alias,N02
+ROW0774,E0761,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0774,E0761,cost_aud,AUD $81.07,81.07,parse source-contract AUD amount,N05
+ROW0774,E0761,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0777,E0764,description, Synthetic storage product 0764 ,Synthetic storage product 0764,normalize whitespace/case or explicit alias,N03
+ROW0777,E0764,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0779,E0766,sku, sku-0766 ,SKU-0766,normalize whitespace/case or explicit alias,N02
+ROW0779,E0766,cost_aud,AUD $87.92,87.92,parse source-contract AUD amount,N05
+ROW0780,E0767,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0783,E0770,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0784,E0771,cost_aud,AUD $94.77,94.77,parse source-contract AUD amount,N05
+ROW0785,E0772,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0786,E0773,sku, sku-0773 ,SKU-0773,normalize whitespace/case or explicit alias,N02
+ROW0786,E0773,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0789,E0776,cost_aud,AUD $5.12,5.12,parse source-contract AUD amount,N05
+ROW0789,E0776,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0790,E0777,description, Synthetic home product 0777 ,Synthetic home product 0777,normalize whitespace/case or explicit alias,N03
+ROW0792,E0779,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0793,E0780,sku, sku-0780 ,SKU-0780,normalize whitespace/case or explicit alias,N02
+ROW0794,E0781,cost_aud,AUD $11.97,11.97,parse source-contract AUD amount,N05
+ROW0795,E0782,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0796,E0783,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0798,E0785,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0799,E0786,cost_aud,AUD $18.82,18.82,parse source-contract AUD amount,N05
+ROW0800,E0787,sku, sku-0787 ,SKU-0787,normalize whitespace/case or explicit alias,N02
+ROW0801,E0788,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0803,E0790,description, Synthetic kitchen product 0790 ,Synthetic kitchen product 0790,normalize whitespace/case or explicit alias,N03
+ROW0804,E0791,cost_aud,AUD $25.67,25.67,parse source-contract AUD amount,N05
+ROW0804,E0791,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0807,E0794,sku, sku-0794 ,SKU-0794,normalize whitespace/case or explicit alias,N02
+ROW0807,E0794,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0807,E0794,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0809,E0796,cost_aud,AUD $32.52,32.52,parse source-contract AUD amount,N05
+ROW0810,E0797,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0813,E0800,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0814,E0801,sku, sku-0801 ,SKU-0801,normalize whitespace/case or explicit alias,N02
+ROW0814,E0801,cost_aud,AUD $39.37,39.37,parse source-contract AUD amount,N05
+ROW0816,E0803,description, Synthetic stationery product 0803 ,Synthetic stationery product 0803,normalize whitespace/case or explicit alias,N03
+ROW0816,E0803,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0818,E0805,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0819,E0806,cost_aud,AUD $46.22,46.22,parse source-contract AUD amount,N05
+ROW0819,E0806,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0821,E0808,sku, sku-0808 ,SKU-0808,normalize whitespace/case or explicit alias,N02
+ROW0822,E0809,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0824,E0811,cost_aud,AUD $53.07,53.07,parse source-contract AUD amount,N05
+ROW0825,E0812,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0828,E0815,sku, sku-0815 ,SKU-0815,normalize whitespace/case or explicit alias,N02
+ROW0828,E0815,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0829,E0816,description, Synthetic storage product 0816 ,Synthetic storage product 0816,normalize whitespace/case or explicit alias,N03
+ROW0829,E0816,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0829,E0816,cost_aud,AUD $59.92,59.92,parse source-contract AUD amount,N05
+ROW0831,E0818,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0834,E0821,cost_aud,AUD $66.77,66.77,parse source-contract AUD amount,N05
+ROW0834,E0821,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0835,E0822,sku, sku-0822 ,SKU-0822,normalize whitespace/case or explicit alias,N02
+ROW0837,E0824,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0839,E0826,cost_aud,AUD $73.62,73.62,parse source-contract AUD amount,N05
+ROW0840,E0827,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0840,E0827,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0842,E0829,sku, sku-0829 ,SKU-0829,normalize whitespace/case or explicit alias,N02
+ROW0842,E0829,description, Synthetic home product 0829 ,Synthetic home product 0829,normalize whitespace/case or explicit alias,N03
+ROW0843,E0830,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0844,E0831,cost_aud,AUD $80.47,80.47,parse source-contract AUD amount,N05
+ROW0846,E0833,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0849,E0836,sku, sku-0836 ,SKU-0836,normalize whitespace/case or explicit alias,N02
+ROW0849,E0836,cost_aud,AUD $87.32,87.32,parse source-contract AUD amount,N05
+ROW0849,E0836,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0851,E0838,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0852,E0839,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0854,E0841,cost_aud,AUD $94.17,94.17,parse source-contract AUD amount,N05
+ROW0855,E0842,description, Synthetic kitchen product 0842 ,Synthetic kitchen product 0842,normalize whitespace/case or explicit alias,N03
+ROW0855,E0842,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0856,E0843,sku, sku-0843 ,SKU-0843,normalize whitespace/case or explicit alias,N02
+ROW0858,E0845,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0859,E0846,cost_aud,AUD $4.52,4.52,parse source-contract AUD amount,N05
+ROW0861,E0848,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0862,E0849,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0863,E0850,sku, sku-0850 ,SKU-0850,normalize whitespace/case or explicit alias,N02
+ROW0864,E0851,cost_aud,AUD $11.37,11.37,parse source-contract AUD amount,N05
+ROW0864,E0851,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0867,E0854,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0868,E0855,description, Synthetic stationery product 0855 ,Synthetic stationery product 0855,normalize whitespace/case or explicit alias,N03
+ROW0869,E0856,cost_aud,AUD $18.22,18.22,parse source-contract AUD amount,N05
+ROW0870,E0857,sku, sku-0857 ,SKU-0857,normalize whitespace/case or explicit alias,N02
+ROW0870,E0857,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0873,E0860,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0873,E0860,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0874,E0861,cost_aud,AUD $25.07,25.07,parse source-contract AUD amount,N05
+ROW0876,E0863,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0877,E0864,sku, sku-0864 ,SKU-0864,normalize whitespace/case or explicit alias,N02
+ROW0879,E0866,cost_aud,AUD $31.92,31.92,parse source-contract AUD amount,N05
+ROW0879,E0866,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0881,E0868,description, Synthetic storage product 0868 ,Synthetic storage product 0868,normalize whitespace/case or explicit alias,N03
+ROW0882,E0869,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0884,E0871,sku, sku-0871 ,SKU-0871,normalize whitespace/case or explicit alias,N02
+ROW0884,E0871,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0884,E0871,cost_aud,AUD $38.77,38.77,parse source-contract AUD amount,N05
+ROW0885,E0872,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0888,E0875,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0889,E0876,cost_aud,AUD $45.62,45.62,parse source-contract AUD amount,N05
+ROW0891,E0878,sku, sku-0878 ,SKU-0878,normalize whitespace/case or explicit alias,N02
+ROW0891,E0878,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0894,E0881,description, Synthetic home product 0881 ,Synthetic home product 0881,normalize whitespace/case or explicit alias,N03
+ROW0894,E0881,cost_aud,AUD $52.47,52.47,parse source-contract AUD amount,N05
+ROW0894,E0881,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0895,E0882,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0897,E0884,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0898,E0885,sku, sku-0885 ,SKU-0885,normalize whitespace/case or explicit alias,N02
+ROW0899,E0886,cost_aud,AUD $59.32,59.32,parse source-contract AUD amount,N05
+ROW0900,E0887,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0903,E0890,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0904,E0891,cost_aud,AUD $66.17,66.17,parse source-contract AUD amount,N05
+ROW0905,E0892,sku, sku-0892 ,SKU-0892,normalize whitespace/case or explicit alias,N02
+ROW0906,E0893,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0906,E0893,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0907,E0894,description, Synthetic kitchen product 0894 ,Synthetic kitchen product 0894,normalize whitespace/case or explicit alias,N03
+ROW0909,E0896,cost_aud,AUD $73.02,73.02,parse source-contract AUD amount,N05
+ROW0909,E0896,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0912,E0899,sku, sku-0899 ,SKU-0899,normalize whitespace/case or explicit alias,N02
+ROW0912,E0899,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0914,E0901,cost_aud,AUD $79.87,79.87,parse source-contract AUD amount,N05
+ROW0915,E0902,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0917,E0904,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0918,E0905,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0919,E0906,sku, sku-0906 ,SKU-0906,normalize whitespace/case or explicit alias,N02
+ROW0919,E0906,cost_aud,AUD $86.72,86.72,parse source-contract AUD amount,N05
+ROW0920,E0907,description, Synthetic stationery product 0907 ,Synthetic stationery product 0907,normalize whitespace/case or explicit alias,N03
+ROW0921,E0908,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0924,E0911,cost_aud,AUD $93.57,93.57,parse source-contract AUD amount,N05
+ROW0924,E0911,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0926,E0913,sku, sku-0913 ,SKU-0913,normalize whitespace/case or explicit alias,N02
+ROW0927,E0914,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0928,E0915,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0929,E0916,cost_aud,AUD $3.92,3.92,parse source-contract AUD amount,N05
+ROW0930,E0917,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0933,E0920,sku, sku-0920 ,SKU-0920,normalize whitespace/case or explicit alias,N02
+ROW0933,E0920,description, Synthetic storage product 0920 ,Synthetic storage product 0920,normalize whitespace/case or explicit alias,N03
+ROW0933,E0920,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0934,E0921,cost_aud,AUD $10.77,10.77,parse source-contract AUD amount,N05
+ROW0936,E0923,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0939,E0926,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0939,E0926,cost_aud,AUD $17.62,17.62,parse source-contract AUD amount,N05
+ROW0939,E0926,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0940,E0927,sku, sku-0927 ,SKU-0927,normalize whitespace/case or explicit alias,N02
+ROW0942,E0929,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0944,E0931,cost_aud,AUD $24.47,24.47,parse source-contract AUD amount,N05
+ROW0945,E0932,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0946,E0933,description, Synthetic home product 0933 ,Synthetic home product 0933,normalize whitespace/case or explicit alias,N03
+ROW0947,E0934,sku, sku-0934 ,SKU-0934,normalize whitespace/case or explicit alias,N02
+ROW0948,E0935,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0949,E0936,cost_aud,AUD $31.32,31.32,parse source-contract AUD amount,N05
+ROW0950,E0937,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0951,E0938,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0954,E0941,sku, sku-0941 ,SKU-0941,normalize whitespace/case or explicit alias,N02
+ROW0954,E0941,cost_aud,AUD $38.17,38.17,parse source-contract AUD amount,N05
+ROW0954,E0941,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0957,E0944,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0959,E0946,description, Synthetic kitchen product 0946 ,Synthetic kitchen product 0946,normalize whitespace/case or explicit alias,N03
+ROW0959,E0946,cost_aud,AUD $45.02,45.02,parse source-contract AUD amount,N05
+ROW0960,E0947,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0961,E0948,sku, sku-0948 ,SKU-0948,normalize whitespace/case or explicit alias,N02
+ROW0961,E0948,category, STORAGE ,Storage,normalize whitespace/case or explicit alias,N04
+ROW0963,E0950,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0964,E0951,cost_aud,AUD $51.87,51.87,parse source-contract AUD amount,N05
+ROW0966,E0953,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0968,E0955,sku, sku-0955 ,SKU-0955,normalize whitespace/case or explicit alias,N02
+ROW0969,E0956,cost_aud,AUD $58.72,58.72,parse source-contract AUD amount,N05
+ROW0969,E0956,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06
+ROW0972,E0959,description, Synthetic stationery product 0959 ,Synthetic stationery product 0959,normalize whitespace/case or explicit alias,N03
+ROW0972,E0959,category, STATIONERY ,Stationery,normalize whitespace/case or explicit alias,N04
+ROW0972,E0959,weight_kg,1250 g,1.25 kg,convert explicit g/kg to kilograms,N06
+ROW0974,E0961,cost_aud,AUD $65.57,65.57,parse source-contract AUD amount,N05
+ROW0975,E0962,sku, sku-0962 ,SKU-0962,normalize whitespace/case or explicit alias,N02
+ROW0975,E0962,weight_kg,800 g,0.8 kg,convert explicit g/kg to kilograms,N06
+ROW0978,E0965,weight_kg,350 g,0.35 kg,convert explicit g/kg to kilograms,N06
+ROW0979,E0966,cost_aud,AUD $72.42,72.42,parse source-contract AUD amount,N05
+ROW0981,E0968,weight_kg,1400 g,1.4 kg,convert explicit g/kg to kilograms,N06
+ROW0982,E0969,sku, sku-0969 ,SKU-0969,normalize whitespace/case or explicit alias,N02
+ROW0983,E0970,category, KITCHEN ,Kitchen,normalize whitespace/case or explicit alias,N04
+ROW0984,E0971,cost_aud,AUD $79.27,79.27,parse source-contract AUD amount,N05
+ROW0984,E0971,weight_kg,950 g,0.95 kg,convert explicit g/kg to kilograms,N06
+ROW0985,E0972,description, Synthetic storage product 0972 ,Synthetic storage product 0972,normalize whitespace/case or explicit alias,N03
+ROW0987,E0974,weight_kg,500 g,0.5 kg,convert explicit g/kg to kilograms,N06
+ROW0989,E0976,sku, sku-0976 ,SKU-0976,normalize whitespace/case or explicit alias,N02
+ROW0989,E0976,cost_aud,AUD $86.12,86.12,parse source-contract AUD amount,N05
+ROW0990,E0977,weight_kg,1550 g,1.55 kg,convert explicit g/kg to kilograms,N06
+ROW0993,E0980,weight_kg,1100 g,1.1 kg,convert explicit g/kg to kilograms,N06
+ROW0994,E0981,category, HOME ,Home,normalize whitespace/case or explicit alias,N04
+ROW0994,E0981,cost_aud,AUD $92.97,92.97,parse source-contract AUD amount,N05
+ROW0996,E0983,sku, sku-0983 ,SKU-0983,normalize whitespace/case or explicit alias,N02
+ROW0996,E0983,weight_kg,650 g,0.65 kg,convert explicit g/kg to kilograms,N06
+ROW0998,E0985,description, Synthetic home product 0985 ,Synthetic home product 0985,normalize whitespace/case or explicit alias,N03
+ROW0999,E0986,cost_aud,AUD $99.82,99.82,parse source-contract AUD amount,N05
+ROW0999,E0986,weight_kg,200 g,0.2 kg,convert explicit g/kg to kilograms,N06

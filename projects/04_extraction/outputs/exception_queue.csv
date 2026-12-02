@@ -1,0 +1,5 @@
+demo,source_file,invoice_id,code,field,source_value,detail,action
+SYNTHETIC,SYN-INV-0007.pdf,SYN-INV-0007,MISSING_SUPPLIER,supplier,,Required supplier is blank,Human review required; source value preserved
+SYNTHETIC,SYN-INV-0014.pdf,SYN-INV-0014,TOTAL_MISMATCH,total,419.46,Invoice total differs from subtotal + tax,Human review required; source value preserved
+SYNTHETIC,SYN-INV-0021.pdf,SYN-INV-0021,INVALID_DATE,invoice_date,2026-13-45,Expected a valid ISO calendar date,Human review required; source value preserved
+SYNTHETIC,SYN-INV-0028.pdf,SYN-INV-0028,INVALID_TAX,tax,TBD,Expected a finite numeric amount with currency recorded separately,Human review required; source value preserved

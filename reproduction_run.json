@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "project": "01_catalogue",
+      "exit_code": 0,
+      "stdout": "{\n  \"added_synthetic_records\": 887,\n  \"changed_retained_records\": 587,\n  \"duplicate_sku_groups_held\": 1,\n  \"duplicate_source_id_groups_held\": 1,\n  \"exact_record_repeats_removed\": 12,\n  \"exception_records\": 25,\n  \"field_change_log_entries\": 795,\n  \"import_candidates\": 963,\n  \"issue_counts\": {\n    \"AMBIGUOUS_CURRENCY\": 1,\n    \"CONFLICTING_SOURCE_ID\": 2,\n    \"DUPLICATE_SKU_REVIEW\": 2,\n    \"MISSING_COST\": 1,\n    \"MISSING_DESCRIPTION\": 6,\n    \"MISSING_SKU\": 4,\n    \"MISSING_SOURCE_ID\": 1,\n    \"NEGATIVE_COST\": 3,\n    \"NONPOSITIVE_WEIGHT\": 1,\n    \"UNKNOWN_CATEGORY\": 1,\n    \"UNSUPPORTED_CURRENCY\": 1,\n    \"UNSUPPORTED_WEIGHT_UNIT\": 2\n  },\n  \"issue_occurrences\": 25,\n  \"label\": \"SYNTHETIC DEMONSTRATION - not client work\",\n  \"original_source_records_reused\": 113,\n  \"prepared_records\": 988,\n  \"primary_outcome\": \"Clean structured product records\",\n  \"schema_version\": \"demo-csv-v1\",\n  \"source_currency\": \"AUD\",\n  \"source_records\": 1000\n}\n",
+      "stderr": ""
+    },
+    {
+      "project": "02_dashboard",
+      "exit_code": 0,
+      "stdout": "{\n  \"metrics\": {\n    \"synthetic\": true,\n    \"currency\": \"AUD\",\n    \"gst_included\": false,\n    \"operating_expenses_included\": false,\n    \"historical_weeks\": 4,\n    \"sale_transactions\": 200,\n    \"return_transactions\": 8,\n    \"sku_count\": 20,\n    \"gross_units_sold\": 500,\n    \"returned_units\": 8,\n    \"net_units_sold\": 492,\n    \"gross_sales_aud\": \"9825.00\",\n    \"refunds_aud\": \"161.00\",\n    \"net_revenue_aud\": \"9664.00\",\n    \"gross_cogs_aud\": \"5895.00\",\n    \"cost_reversal_aud\": \"96.60\",\n    \"net_cogs_aud\": \"5798.40\",\n    \"gross_profit_aud\": \"3865.60\",\n    \"gross_margin_fraction\": 0.4,\n    \"opening_stock_units\": 790,\n    \"received_stock_units\": 140,\n    \"source_closing_stock_before_returns\": 430,\n    \"closing_stock_units\": 438,\n    \"stock_as_of\": \"end of synthetic week 4\",\n    \"all_returned_units_assumed_resalable\": true,\n    \"forecasting_performed\": false,\n    \"replenishment_recommendations_performed\": false\n  },\n  \"checks_passed\": 46,\n  \"checks_total\": 46,\n  \"source_sha256\": \"adbd9ce356c8a0dfcb291763bb9b605eb7aa563a28cbd5a6558478f724e5e25a\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "project": "03_forecast",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"checks_passed\": 15,\n  \"output\": \"~/demo/portfolio/public_demo/projects/03_forecast\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "project": "04_extraction",
+      "exit_code": 0,
+      "stdout": "{\n  \"demo\": \"SYNTHETIC - two supported text layouts only\",\n  \"source_pdf_count\": 30,\n  \"layouts\": {\n    \"A\": 15,\n    \"B\": 15\n  },\n  \"invoice_count\": 30,\n  \"line_item_count\": 90,\n  \"header_fields_per_invoice\": 8,\n  \"header_field_matches\": 240,\n  \"header_field_comparisons\": 240,\n  \"header_field_match_rate\": 1.0,\n  \"line_fields_per_item\": 6,\n  \"line_field_matches\": 540,\n  \"line_field_comparisons\": 540,\n  \"line_field_match_rate\": 1.0,\n  \"validated_invoices\": 26,\n  \"review_invoices\": 4,\n  \"exception_count\": 4,\n  \"line_arithmetic_passes\": 90,\n  \"line_arithmetic_comparisons\": 90,\n  \"subtotal_reconciliation_passes\": 30,\n  \"subtotal_reconciliation_comparisons\": 30,\n  \"total_reconciliation_passes\": 28,\n  \"total_reconciliation_eligible\": 29,\n  \"total_reconciliation_unavailable\": 1,\n  \"all_source_subtotals_usd\": \"7372.67\",\n  \"all_declared_totals_usd\": \"8114.95\",\n  \"numeric_tax_values_usd\": \"723.51\",\n  \"numeric_tax_value_count\": 29,\n  \"validated_subtotal_usd\": \"5933.61\",\n  \"validated_tax_usd\": \"593.37\",\n  \"validated_total_usd\": \"6526.98\",\n  \"interpretation\": \"Exact field matches measure capture of generated source values, including deliberately invalid values. They do not imply those values are correct or prove general extraction accuracy.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "project": "05_routing",
+      "exit_code": 0,
+      "stdout": "{\n  \"metrics\": {\n    \"actual_approvals\": 0,\n    \"events_recorded\": 50,\n    \"exception_reasons\": {\n      \"MISSING_OWNER\": 5\n    },\n    \"exception_request_amount_usd\": \"3800.00\",\n    \"exceptions_queued\": 5,\n    \"mock_tasks_created\": 45,\n    \"policy_sha256\": \"6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269\",\n    \"policy_version\": \"mock-policy-v1\",\n    \"purchases_made\": 0,\n    \"real_messages_sent\": 0,\n    \"requests_processed\": 50,\n    \"synthetic\": true,\n    \"task_request_amount_usd\": \"66850.00\",\n    \"tasks_by_band\": {\n      \"DIRECTOR\": 10,\n      \"LEAD\": 15,\n      \"MANAGER\": 20\n    },\n    \"tasks_by_department\": {\n      \"Facilities\": 15,\n      \"IT\": 15,\n      \"Operations\": 15\n    },\n    \"total_request_amount_usd\": \"70650.00\"\n  },\n  \"checks_passed\": 25,\n  \"checks_total\": 25\n}\n",
+      "stderr": ""
+    }
+  ]
+}

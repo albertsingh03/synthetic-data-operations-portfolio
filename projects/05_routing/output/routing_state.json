@@ -1,0 +1,1410 @@
+{
+  "events": [
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "16e38b142c8cada026f305b5f87971cecf7e2f9d2a70613302e333bbbf90f985",
+      "output_id": "MOCK-TASK-REQ-001",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-001",
+      "sequence": 1,
+      "simulated_at": "2026-01-05T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "ac8200378f694444d862783d4bf370040a6a63a988f8a23c78fb0cadfec9a6b3",
+      "output_id": "MOCK-TASK-REQ-002",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-002",
+      "sequence": 2,
+      "simulated_at": "2026-01-05T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "86545a537f71fe95c792193e79a79619d90528dd3d40cfbfb93467e241213c87",
+      "output_id": "MOCK-TASK-REQ-003",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-003",
+      "sequence": 3,
+      "simulated_at": "2026-01-05T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "61c7a11d0a88edfa401b90ecda644c90e2f29ba31d6688829bc4246389798bd6",
+      "output_id": "MOCK-TASK-REQ-004",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-004",
+      "sequence": 4,
+      "simulated_at": "2026-01-05T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "2b906e9eb1480a1ea0483adecb0b72fc22eae944435c62ce583d23cc8daeb621",
+      "output_id": "MOCK-TASK-REQ-005",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-005",
+      "sequence": 5,
+      "simulated_at": "2026-01-05T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "9179a3738098e1d83fc0e62815cef2516567dbadb83b34006d3b2babbc4acbb6",
+      "output_id": "MOCK-TASK-REQ-006",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-006",
+      "sequence": 6,
+      "simulated_at": "2026-01-06T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "e51ec0f1afa78206d185d5dc6855b0bebfc315fcdcb92f1db0097212d9bc326a",
+      "output_id": "MOCK-TASK-REQ-007",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-007",
+      "sequence": 7,
+      "simulated_at": "2026-01-06T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "f83235d73e3a3c369682dcf0a0e85ded3ac6c787b1ccc636b1e9307a4e15a229",
+      "output_id": "MOCK-TASK-REQ-008",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-008",
+      "sequence": 8,
+      "simulated_at": "2026-01-06T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "94b46b32bb6df85132b3d9d0e77c4d8d01e71a2ca5ee203249b7f3acbd85fe97",
+      "output_id": "MOCK-TASK-REQ-009",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-009",
+      "sequence": 9,
+      "simulated_at": "2026-01-06T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "EXCEPTION_QUEUED",
+      "input_sha256": "2ecc78f3f1c192ccf7b4d045852c6f9e42a915c46669401c378b640198f36d2e",
+      "output_id": "MOCK-EXC-REQ-010",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-010",
+      "sequence": 10,
+      "simulated_at": "2026-01-06T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "57abccb9d68f7a8101cf2a328ab3b89a5f301cde7da7291f83d1364b261cb0be",
+      "output_id": "MOCK-TASK-REQ-011",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-011",
+      "sequence": 11,
+      "simulated_at": "2026-01-07T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "3a6717d8735d923e8235dfdf04a76fcba5e347f85c197d446c6db168e44c9917",
+      "output_id": "MOCK-TASK-REQ-012",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-012",
+      "sequence": 12,
+      "simulated_at": "2026-01-07T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "3a3c95ecef79f9300f7e1c174565112fe082d71655cb7459d186fee280c497df",
+      "output_id": "MOCK-TASK-REQ-013",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-013",
+      "sequence": 13,
+      "simulated_at": "2026-01-07T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "8825a2d6c943bc65088872d03fff87191dc08e03df746fb9742a4f9f0fcb3492",
+      "output_id": "MOCK-TASK-REQ-014",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-014",
+      "sequence": 14,
+      "simulated_at": "2026-01-07T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "845cb506c8d1965ff63822c3bffb683e241822f5a7f74d1c52116e1097d43384",
+      "output_id": "MOCK-TASK-REQ-015",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-015",
+      "sequence": 15,
+      "simulated_at": "2026-01-07T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "315ddc473fe369f1b387212722b51356256ecda460225ebf24b30141f296efdf",
+      "output_id": "MOCK-TASK-REQ-016",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-016",
+      "sequence": 16,
+      "simulated_at": "2026-01-08T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "15795311621fd720f6368c45e92dfc89fb0b14815fa98879826382e0dead29e3",
+      "output_id": "MOCK-TASK-REQ-017",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-017",
+      "sequence": 17,
+      "simulated_at": "2026-01-08T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "a94dfdfc749576ff5a79658fb3c0e9a9ee941da803a1ea514ae24bce348416b5",
+      "output_id": "MOCK-TASK-REQ-018",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-018",
+      "sequence": 18,
+      "simulated_at": "2026-01-08T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "2fa98e0feb9b489d6c51e931cfc58de8bc84f141d2ae1261610d077e0c467746",
+      "output_id": "MOCK-TASK-REQ-019",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-019",
+      "sequence": 19,
+      "simulated_at": "2026-01-08T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "EXCEPTION_QUEUED",
+      "input_sha256": "1087ae9455beb026b0d154566dce83359be23877505f2b443a70075204a771a6",
+      "output_id": "MOCK-EXC-REQ-020",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-020",
+      "sequence": 20,
+      "simulated_at": "2026-01-08T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "00ab0882101474e67adf6e0768ef6562431739f311d8680ddbddb15cb927c6b7",
+      "output_id": "MOCK-TASK-REQ-021",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-021",
+      "sequence": 21,
+      "simulated_at": "2026-01-09T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "e1c2d82999c18b815432906c247012a2245064be11d21e5d5791e124d196a7df",
+      "output_id": "MOCK-TASK-REQ-022",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-022",
+      "sequence": 22,
+      "simulated_at": "2026-01-09T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "fa68e97d8b9c0221ee4b25abca8483406ef0e02f403804a4c7c0f84def505b85",
+      "output_id": "MOCK-TASK-REQ-023",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-023",
+      "sequence": 23,
+      "simulated_at": "2026-01-09T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "6c86c36f51d760603a2a651493dd66b4d5a657170f05f38818aab1a9830bd006",
+      "output_id": "MOCK-TASK-REQ-024",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-024",
+      "sequence": 24,
+      "simulated_at": "2026-01-09T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "5fb8c4f87110d51653cb8a27dc41d8298e3e14a74481160aa54c4ee2196312dd",
+      "output_id": "MOCK-TASK-REQ-025",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-025",
+      "sequence": 25,
+      "simulated_at": "2026-01-09T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "d1cd0a457832700c928543742373cd9fcf7ac0cb99a74b105a3c19f650622641",
+      "output_id": "MOCK-TASK-REQ-026",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-026",
+      "sequence": 26,
+      "simulated_at": "2026-01-10T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "c93e54863dc19e1343ca4b8ab2b794d12c4f5da8e5f79d9912776f0a6adedbc4",
+      "output_id": "MOCK-TASK-REQ-027",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-027",
+      "sequence": 27,
+      "simulated_at": "2026-01-10T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "a8546411065f50c33da87afc905012739bc7165b7a843bb92febf9375b2addc7",
+      "output_id": "MOCK-TASK-REQ-028",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-028",
+      "sequence": 28,
+      "simulated_at": "2026-01-10T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "34846ea836268317955251fd6bc21a66c769361691ee20d742ff2e53680e9868",
+      "output_id": "MOCK-TASK-REQ-029",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-029",
+      "sequence": 29,
+      "simulated_at": "2026-01-10T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "EXCEPTION_QUEUED",
+      "input_sha256": "e8cdddac5141e723593300505d03fb5ea4cf7eba6e9ac098251b7f8395674c15",
+      "output_id": "MOCK-EXC-REQ-030",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-030",
+      "sequence": 30,
+      "simulated_at": "2026-01-10T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "8256740cd40a1c2cd11a8d0b6735daf4a4b558dde0aa8a71809df084d730376b",
+      "output_id": "MOCK-TASK-REQ-031",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-031",
+      "sequence": 31,
+      "simulated_at": "2026-01-11T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "199b68be802ae21265c681f12286a8b625f822e95bd8e8aeb08b4f5d6bf11503",
+      "output_id": "MOCK-TASK-REQ-032",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-032",
+      "sequence": 32,
+      "simulated_at": "2026-01-11T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "b9df24e93f3475ec9b505617a9bc38f62f377525ea0d1fc87a3530165a28917a",
+      "output_id": "MOCK-TASK-REQ-033",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-033",
+      "sequence": 33,
+      "simulated_at": "2026-01-11T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "de7f2582290233c15884ee3093094b05dcb00fb5b1ec489a9b8e343f3b401917",
+      "output_id": "MOCK-TASK-REQ-034",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-034",
+      "sequence": 34,
+      "simulated_at": "2026-01-11T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "4ede6dee5a0254153252b8ab52d45c5be03b878b8854bccbc9a9847aa8aa0793",
+      "output_id": "MOCK-TASK-REQ-035",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-035",
+      "sequence": 35,
+      "simulated_at": "2026-01-11T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "d46ba64cd3004d39ee756584befa0a98e41bba3323bfcd6910bd6e5459bbc0b3",
+      "output_id": "MOCK-TASK-REQ-036",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-036",
+      "sequence": 36,
+      "simulated_at": "2026-01-12T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "2d27571588e0f036bc73c88e25f9028a0a57b932b5d0ab6fbd1ba2ead8b333c8",
+      "output_id": "MOCK-TASK-REQ-037",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-037",
+      "sequence": 37,
+      "simulated_at": "2026-01-12T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "07a325fb83ba82524dd5585d37e4669b42be9e368f8faa7a9c5fe642efdab68c",
+      "output_id": "MOCK-TASK-REQ-038",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-038",
+      "sequence": 38,
+      "simulated_at": "2026-01-12T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "f66b9d64c00026f27366c7be3cd0cb14162c42464903c9d329434097aab221de",
+      "output_id": "MOCK-TASK-REQ-039",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-039",
+      "sequence": 39,
+      "simulated_at": "2026-01-12T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "EXCEPTION_QUEUED",
+      "input_sha256": "ab0b9bec28b64de4688b23d51b95adca1b3efc800a61b2bcbfe6716c9555d7f8",
+      "output_id": "MOCK-EXC-REQ-040",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-040",
+      "sequence": 40,
+      "simulated_at": "2026-01-12T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "1dbdea1b454eaca6032d0bfaaa8ee8c23f46afe9f9cdb22178c20d9f4da74bed",
+      "output_id": "MOCK-TASK-REQ-041",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-041",
+      "sequence": 41,
+      "simulated_at": "2026-01-13T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "61d28f5d68e28cfea38f35c6d62f43711749417aa0178113fcd699281e9c7308",
+      "output_id": "MOCK-TASK-REQ-042",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-042",
+      "sequence": 42,
+      "simulated_at": "2026-01-13T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "5452fba088793f0cacc81406f2f5dc0f87ef1b7a660811fc7760f5d38fa93b8b",
+      "output_id": "MOCK-TASK-REQ-043",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-043",
+      "sequence": 43,
+      "simulated_at": "2026-01-13T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "09ec20b9ff8bc0f6c8e367ae3e6e67106fa8d7272d69dce77c14567af745715b",
+      "output_id": "MOCK-TASK-REQ-044",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-044",
+      "sequence": 44,
+      "simulated_at": "2026-01-13T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "d4bb32e7af495525e4beab0266dc3afef3aa0713bdb76ebabdaff5560e58215f",
+      "output_id": "MOCK-TASK-REQ-045",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-045",
+      "sequence": 45,
+      "simulated_at": "2026-01-13T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "957989e28dd271a12b0358ce216ca1d9e48c51b1ac76cad2a81928d213923008",
+      "output_id": "MOCK-TASK-REQ-046",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-046",
+      "sequence": 46,
+      "simulated_at": "2026-01-14T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "4521c37ca11968b385cf70bf713874f6cbcd4bff53f193edc663e5ecaab3c47c",
+      "output_id": "MOCK-TASK-REQ-047",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-047",
+      "sequence": 47,
+      "simulated_at": "2026-01-14T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "502e741535b0226e9b5ba17292bc89405f3d6c2db0afc7f5e859a4d91ff6aaba",
+      "output_id": "MOCK-TASK-REQ-048",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-048",
+      "sequence": 48,
+      "simulated_at": "2026-01-14T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "MOCK_TASK_CREATED",
+      "input_sha256": "e7047b1286b22683c5675b17bf5bee4d4e37c940b3829276fc0cc01dd337320e",
+      "output_id": "MOCK-TASK-REQ-049",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-049",
+      "sequence": 49,
+      "simulated_at": "2026-01-14T09:00:00Z",
+      "synthetic": "TRUE"
+    },
+    {
+      "event_type": "EXCEPTION_QUEUED",
+      "input_sha256": "2327afa43d1a964da176b397cdd954997fe676c2932eadb2996f92782864f710",
+      "output_id": "MOCK-EXC-REQ-050",
+      "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+      "request_id": "REQ-050",
+      "sequence": 50,
+      "simulated_at": "2026-01-14T09:00:00Z",
+      "synthetic": "TRUE"
+    }
+  ],
+  "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+  "policy_version": "mock-policy-v1",
+  "processed": {
+    "REQ-001": {
+      "input_sha256": "16e38b142c8cada026f305b5f87971cecf7e2f9d2a70613302e333bbbf90f985",
+      "result": {
+        "amount_usd": "120.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-TEAM_LEAD",
+        "request_id": "REQ-001",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-001"
+      }
+    },
+    "REQ-002": {
+      "input_sha256": "ac8200378f694444d862783d4bf370040a6a63a988f8a23c78fb0cadfec9a6b3",
+      "result": {
+        "amount_usd": "499.99",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-TEAM_LEAD",
+        "request_id": "REQ-002",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-002"
+      }
+    },
+    "REQ-003": {
+      "input_sha256": "86545a537f71fe95c792193e79a79619d90528dd3d40cfbfb93467e241213c87",
+      "result": {
+        "amount_usd": "500.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-TEAM_LEAD",
+        "request_id": "REQ-003",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-003"
+      }
+    },
+    "REQ-004": {
+      "input_sha256": "61c7a11d0a88edfa401b90ecda644c90e2f29ba31d6688829bc4246389798bd6",
+      "result": {
+        "amount_usd": "500.01",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-004",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-004"
+      }
+    },
+    "REQ-005": {
+      "input_sha256": "2b906e9eb1480a1ea0483adecb0b72fc22eae944435c62ce583d23cc8daeb621",
+      "result": {
+        "amount_usd": "1250.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-005",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-005"
+      }
+    },
+    "REQ-006": {
+      "input_sha256": "9179a3738098e1d83fc0e62815cef2516567dbadb83b34006d3b2babbc4acbb6",
+      "result": {
+        "amount_usd": "1999.99",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-006",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-006"
+      }
+    },
+    "REQ-007": {
+      "input_sha256": "e51ec0f1afa78206d185d5dc6855b0bebfc315fcdcb92f1db0097212d9bc326a",
+      "result": {
+        "amount_usd": "2000.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-007",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-007"
+      }
+    },
+    "REQ-008": {
+      "input_sha256": "f83235d73e3a3c369682dcf0a0e85ded3ac6c787b1ccc636b1e9307a4e15a229",
+      "result": {
+        "amount_usd": "2000.01",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-DIRECTOR",
+        "request_id": "REQ-008",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-008"
+      }
+    },
+    "REQ-009": {
+      "input_sha256": "94b46b32bb6df85132b3d9d0e77c4d8d01e71a2ca5ee203249b7f3acbd85fe97",
+      "result": {
+        "amount_usd": "4500.00",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-DIRECTOR",
+        "request_id": "REQ-009",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-009"
+      }
+    },
+    "REQ-010": {
+      "input_sha256": "2ecc78f3f1c192ccf7b4d045852c6f9e42a915c46669401c378b640198f36d2e",
+      "result": {
+        "amount_usd": "760.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Research",
+        "description": "MOCK pilot supplies",
+        "exception_id": "MOCK-EXC-REQ-010",
+        "outcome": "EXCEPTION",
+        "reason": "MISSING_OWNER",
+        "request_id": "REQ-010",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "manager",
+        "status": "MOCK_HUMAN_REVIEW_REQUIRED",
+        "synthetic": "TRUE"
+      }
+    },
+    "REQ-011": {
+      "input_sha256": "57abccb9d68f7a8101cf2a328ab3b89a5f301cde7da7291f83d1364b261cb0be",
+      "result": {
+        "amount_usd": "120.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-TEAM_LEAD",
+        "request_id": "REQ-011",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-011"
+      }
+    },
+    "REQ-012": {
+      "input_sha256": "3a6717d8735d923e8235dfdf04a76fcba5e347f85c197d446c6db168e44c9917",
+      "result": {
+        "amount_usd": "499.99",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-TEAM_LEAD",
+        "request_id": "REQ-012",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-012"
+      }
+    },
+    "REQ-013": {
+      "input_sha256": "3a3c95ecef79f9300f7e1c174565112fe082d71655cb7459d186fee280c497df",
+      "result": {
+        "amount_usd": "500.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-TEAM_LEAD",
+        "request_id": "REQ-013",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-013"
+      }
+    },
+    "REQ-014": {
+      "input_sha256": "8825a2d6c943bc65088872d03fff87191dc08e03df746fb9742a4f9f0fcb3492",
+      "result": {
+        "amount_usd": "500.01",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-014",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-014"
+      }
+    },
+    "REQ-015": {
+      "input_sha256": "845cb506c8d1965ff63822c3bffb683e241822f5a7f74d1c52116e1097d43384",
+      "result": {
+        "amount_usd": "1250.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-015",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-015"
+      }
+    },
+    "REQ-016": {
+      "input_sha256": "315ddc473fe369f1b387212722b51356256ecda460225ebf24b30141f296efdf",
+      "result": {
+        "amount_usd": "1999.99",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-016",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-016"
+      }
+    },
+    "REQ-017": {
+      "input_sha256": "15795311621fd720f6368c45e92dfc89fb0b14815fa98879826382e0dead29e3",
+      "result": {
+        "amount_usd": "2000.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-017",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-017"
+      }
+    },
+    "REQ-018": {
+      "input_sha256": "a94dfdfc749576ff5a79658fb3c0e9a9ee941da803a1ea514ae24bce348416b5",
+      "result": {
+        "amount_usd": "2000.01",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-DIRECTOR",
+        "request_id": "REQ-018",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-018"
+      }
+    },
+    "REQ-019": {
+      "input_sha256": "2fa98e0feb9b489d6c51e931cfc58de8bc84f141d2ae1261610d077e0c467746",
+      "result": {
+        "amount_usd": "4500.00",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-DIRECTOR",
+        "request_id": "REQ-019",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-019"
+      }
+    },
+    "REQ-020": {
+      "input_sha256": "1087ae9455beb026b0d154566dce83359be23877505f2b443a70075204a771a6",
+      "result": {
+        "amount_usd": "760.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Research",
+        "description": "MOCK pilot supplies",
+        "exception_id": "MOCK-EXC-REQ-020",
+        "outcome": "EXCEPTION",
+        "reason": "MISSING_OWNER",
+        "request_id": "REQ-020",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "manager",
+        "status": "MOCK_HUMAN_REVIEW_REQUIRED",
+        "synthetic": "TRUE"
+      }
+    },
+    "REQ-021": {
+      "input_sha256": "00ab0882101474e67adf6e0768ef6562431739f311d8680ddbddb15cb927c6b7",
+      "result": {
+        "amount_usd": "120.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-TEAM_LEAD",
+        "request_id": "REQ-021",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-021"
+      }
+    },
+    "REQ-022": {
+      "input_sha256": "e1c2d82999c18b815432906c247012a2245064be11d21e5d5791e124d196a7df",
+      "result": {
+        "amount_usd": "499.99",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-TEAM_LEAD",
+        "request_id": "REQ-022",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-022"
+      }
+    },
+    "REQ-023": {
+      "input_sha256": "fa68e97d8b9c0221ee4b25abca8483406ef0e02f403804a4c7c0f84def505b85",
+      "result": {
+        "amount_usd": "500.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-TEAM_LEAD",
+        "request_id": "REQ-023",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-023"
+      }
+    },
+    "REQ-024": {
+      "input_sha256": "6c86c36f51d760603a2a651493dd66b4d5a657170f05f38818aab1a9830bd006",
+      "result": {
+        "amount_usd": "500.01",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-024",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-024"
+      }
+    },
+    "REQ-025": {
+      "input_sha256": "5fb8c4f87110d51653cb8a27dc41d8298e3e14a74481160aa54c4ee2196312dd",
+      "result": {
+        "amount_usd": "1250.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-025",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-025"
+      }
+    },
+    "REQ-026": {
+      "input_sha256": "d1cd0a457832700c928543742373cd9fcf7ac0cb99a74b105a3c19f650622641",
+      "result": {
+        "amount_usd": "1999.99",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-026",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-026"
+      }
+    },
+    "REQ-027": {
+      "input_sha256": "c93e54863dc19e1343ca4b8ab2b794d12c4f5da8e5f79d9912776f0a6adedbc4",
+      "result": {
+        "amount_usd": "2000.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-027",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-027"
+      }
+    },
+    "REQ-028": {
+      "input_sha256": "a8546411065f50c33da87afc905012739bc7165b7a843bb92febf9375b2addc7",
+      "result": {
+        "amount_usd": "2000.01",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-DIRECTOR",
+        "request_id": "REQ-028",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-028"
+      }
+    },
+    "REQ-029": {
+      "input_sha256": "34846ea836268317955251fd6bc21a66c769361691ee20d742ff2e53680e9868",
+      "result": {
+        "amount_usd": "4500.00",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-DIRECTOR",
+        "request_id": "REQ-029",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-029"
+      }
+    },
+    "REQ-030": {
+      "input_sha256": "e8cdddac5141e723593300505d03fb5ea4cf7eba6e9ac098251b7f8395674c15",
+      "result": {
+        "amount_usd": "760.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Research",
+        "description": "MOCK pilot supplies",
+        "exception_id": "MOCK-EXC-REQ-030",
+        "outcome": "EXCEPTION",
+        "reason": "MISSING_OWNER",
+        "request_id": "REQ-030",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "manager",
+        "status": "MOCK_HUMAN_REVIEW_REQUIRED",
+        "synthetic": "TRUE"
+      }
+    },
+    "REQ-031": {
+      "input_sha256": "8256740cd40a1c2cd11a8d0b6735daf4a4b558dde0aa8a71809df084d730376b",
+      "result": {
+        "amount_usd": "120.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-TEAM_LEAD",
+        "request_id": "REQ-031",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-031"
+      }
+    },
+    "REQ-032": {
+      "input_sha256": "199b68be802ae21265c681f12286a8b625f822e95bd8e8aeb08b4f5d6bf11503",
+      "result": {
+        "amount_usd": "499.99",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-TEAM_LEAD",
+        "request_id": "REQ-032",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-032"
+      }
+    },
+    "REQ-033": {
+      "input_sha256": "b9df24e93f3475ec9b505617a9bc38f62f377525ea0d1fc87a3530165a28917a",
+      "result": {
+        "amount_usd": "500.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-TEAM_LEAD",
+        "request_id": "REQ-033",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-033"
+      }
+    },
+    "REQ-034": {
+      "input_sha256": "de7f2582290233c15884ee3093094b05dcb00fb5b1ec489a9b8e343f3b401917",
+      "result": {
+        "amount_usd": "500.01",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-034",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-034"
+      }
+    },
+    "REQ-035": {
+      "input_sha256": "4ede6dee5a0254153252b8ab52d45c5be03b878b8854bccbc9a9847aa8aa0793",
+      "result": {
+        "amount_usd": "1250.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-035",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-035"
+      }
+    },
+    "REQ-036": {
+      "input_sha256": "d46ba64cd3004d39ee756584befa0a98e41bba3323bfcd6910bd6e5459bbc0b3",
+      "result": {
+        "amount_usd": "1999.99",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-036",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-036"
+      }
+    },
+    "REQ-037": {
+      "input_sha256": "2d27571588e0f036bc73c88e25f9028a0a57b932b5d0ab6fbd1ba2ead8b333c8",
+      "result": {
+        "amount_usd": "2000.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-037",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-037"
+      }
+    },
+    "REQ-038": {
+      "input_sha256": "07a325fb83ba82524dd5585d37e4669b42be9e368f8faa7a9c5fe642efdab68c",
+      "result": {
+        "amount_usd": "2000.01",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-DIRECTOR",
+        "request_id": "REQ-038",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-038"
+      }
+    },
+    "REQ-039": {
+      "input_sha256": "f66b9d64c00026f27366c7be3cd0cb14162c42464903c9d329434097aab221de",
+      "result": {
+        "amount_usd": "4500.00",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-DIRECTOR",
+        "request_id": "REQ-039",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-039"
+      }
+    },
+    "REQ-040": {
+      "input_sha256": "ab0b9bec28b64de4688b23d51b95adca1b3efc800a61b2bcbfe6716c9555d7f8",
+      "result": {
+        "amount_usd": "760.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Research",
+        "description": "MOCK pilot supplies",
+        "exception_id": "MOCK-EXC-REQ-040",
+        "outcome": "EXCEPTION",
+        "reason": "MISSING_OWNER",
+        "request_id": "REQ-040",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "manager",
+        "status": "MOCK_HUMAN_REVIEW_REQUIRED",
+        "synthetic": "TRUE"
+      }
+    },
+    "REQ-041": {
+      "input_sha256": "1dbdea1b454eaca6032d0bfaaa8ee8c23f46afe9f9cdb22178c20d9f4da74bed",
+      "result": {
+        "amount_usd": "120.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-TEAM_LEAD",
+        "request_id": "REQ-041",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-041"
+      }
+    },
+    "REQ-042": {
+      "input_sha256": "61d28f5d68e28cfea38f35c6d62f43711749417aa0178113fcd699281e9c7308",
+      "result": {
+        "amount_usd": "499.99",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-TEAM_LEAD",
+        "request_id": "REQ-042",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-042"
+      }
+    },
+    "REQ-043": {
+      "input_sha256": "5452fba088793f0cacc81406f2f5dc0f87ef1b7a660811fc7760f5d38fa93b8b",
+      "result": {
+        "amount_usd": "500.00",
+        "band_id": "LEAD",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-TEAM_LEAD",
+        "request_id": "REQ-043",
+        "requester_mock": "MOCK-REQUESTER-03",
+        "required_role": "team_lead",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-043"
+      }
+    },
+    "REQ-044": {
+      "input_sha256": "09ec20b9ff8bc0f6c8e367ae3e6e67106fa8d7272d69dce77c14567af745715b",
+      "result": {
+        "amount_usd": "500.01",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-044",
+        "requester_mock": "MOCK-REQUESTER-04",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-044"
+      }
+    },
+    "REQ-045": {
+      "input_sha256": "d4bb32e7af495525e4beab0266dc3afef3aa0713bdb76ebabdaff5560e58215f",
+      "result": {
+        "amount_usd": "1250.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-MANAGER",
+        "request_id": "REQ-045",
+        "requester_mock": "MOCK-REQUESTER-05",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-045"
+      }
+    },
+    "REQ-046": {
+      "input_sha256": "957989e28dd271a12b0358ce216ca1d9e48c51b1ac76cad2a81928d213923008",
+      "result": {
+        "amount_usd": "1999.99",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-MANAGER",
+        "request_id": "REQ-046",
+        "requester_mock": "MOCK-REQUESTER-06",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-046"
+      }
+    },
+    "REQ-047": {
+      "input_sha256": "4521c37ca11968b385cf70bf713874f6cbcd4bff53f193edc663e5ecaab3c47c",
+      "result": {
+        "amount_usd": "2000.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Operations",
+        "description": "MOCK warehouse supplies",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-OPS-MANAGER",
+        "request_id": "REQ-047",
+        "requester_mock": "MOCK-REQUESTER-07",
+        "required_role": "manager",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-047"
+      }
+    },
+    "REQ-048": {
+      "input_sha256": "502e741535b0226e9b5ba17292bc89405f3d6c2db0afc7f5e859a4d91ff6aaba",
+      "result": {
+        "amount_usd": "2000.01",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "Facilities",
+        "description": "MOCK maintenance materials",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-FAC-DIRECTOR",
+        "request_id": "REQ-048",
+        "requester_mock": "MOCK-REQUESTER-08",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-048"
+      }
+    },
+    "REQ-049": {
+      "input_sha256": "e7047b1286b22683c5675b17bf5bee4d4e37c940b3829276fc0cc01dd337320e",
+      "result": {
+        "amount_usd": "4500.00",
+        "band_id": "DIRECTOR",
+        "currency": "USD",
+        "department": "IT",
+        "description": "MOCK peripheral bundle",
+        "outcome": "TASK",
+        "owner_mock": "MOCK-IT-DIRECTOR",
+        "request_id": "REQ-049",
+        "requester_mock": "MOCK-REQUESTER-01",
+        "required_role": "director",
+        "status": "MOCK_REVIEW_REQUIRED",
+        "synthetic": "TRUE",
+        "task_id": "MOCK-TASK-REQ-049"
+      }
+    },
+    "REQ-050": {
+      "input_sha256": "2327afa43d1a964da176b397cdd954997fe676c2932eadb2996f92782864f710",
+      "result": {
+        "amount_usd": "760.00",
+        "band_id": "MANAGER",
+        "currency": "USD",
+        "department": "Research",
+        "description": "MOCK pilot supplies",
+        "exception_id": "MOCK-EXC-REQ-050",
+        "outcome": "EXCEPTION",
+        "reason": "MISSING_OWNER",
+        "request_id": "REQ-050",
+        "requester_mock": "MOCK-REQUESTER-02",
+        "required_role": "manager",
+        "status": "MOCK_HUMAN_REVIEW_REQUIRED",
+        "synthetic": "TRUE"
+      }
+    }
+  },
+  "schema_version": 1,
+  "simulation_only": true
+}

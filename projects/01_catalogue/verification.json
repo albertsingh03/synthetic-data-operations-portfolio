@@ -1,0 +1,129 @@
+{
+  "all_passed": true,
+  "artifact_sha256": {
+    "inputs/raw_catalogue.csv": "65cfb84780ffae6aa617ec260ffb5a101308ba71ba1f1c6d0e4a912c30da2a3d",
+    "metrics.json": "87db652e1e347ad2cd4be5cf8253cb2147145ef0324cf70008a3b0b9101c7ef1",
+    "outputs/change_log.csv": "e32e58ac6765b8f213ec4743c1b25a93ca1d249e660bc4f6dc5336e8317ee0d5",
+    "outputs/exceptions.csv": "c52f8f3d0ff60603d0292dfaf6220538cb77068c0bcf452810b5ed8616c22ae0",
+    "outputs/import_candidates.csv": "73eabc2730dd3576fb29742c79052c4a242b3395e46beaf4db32b1b1b3170db8",
+    "outputs/prepared_catalogue.csv": "c5e19eec9b4392d0d85c6315577215800b1ea92d0ea2176cf93e410ed4a17e31",
+    "outputs/removed_exact_duplicates.csv": "ce7ab67c701f6d2ba8a4b361352908ccaf906b687447ebd4aa71af5d322f20c4",
+    "schema_rules.json": "27c39382e8dd454b2a937d67a688945d349e60fa2e233e2879801ba608235046",
+    "workbook_data.json": "4612a4604e7cc828f51c2151c639e38539a412e33fbe8802fe6e88fddda71602"
+  },
+  "checks_passed": 22,
+  "checks_total": 22,
+  "label": "SYNTHETIC DEMONSTRATION - not client work",
+  "tests": [
+    {
+      "detail": "Exactly 1,000 physical source rows",
+      "passed": true,
+      "test": "source_count"
+    },
+    {
+      "detail": "Original 113 rows remain in original order and with original values",
+      "passed": true,
+      "test": "original_rows_preserved"
+    },
+    {
+      "detail": "Only 12 complete-record repeats are removed",
+      "passed": true,
+      "test": "known_exact_repeats"
+    },
+    {
+      "detail": "1,000 = 988 prepared + 12 removed",
+      "passed": true,
+      "test": "row_count_reconciliation"
+    },
+    {
+      "detail": "Every physical row is either retained once or accounted for as an exact repeat",
+      "passed": true,
+      "test": "physical_row_coverage"
+    },
+    {
+      "detail": "Prepared raw_row_id values are unique",
+      "passed": true,
+      "test": "unique_prepared_row_ids"
+    },
+    {
+      "detail": "Each removed payload equals its named retained original",
+      "passed": true,
+      "test": "removed_payload_is_identical"
+    },
+    {
+      "detail": "Both conflicting SKU-0071 values are retained and held",
+      "passed": true,
+      "test": "conflicting_sku_preserved"
+    },
+    {
+      "detail": "Non-identical records with duplicate source ID are held, never deduplicated",
+      "passed": true,
+      "test": "conflicting_source_id_preserved"
+    },
+    {
+      "detail": "All candidate rows satisfy the explicit demo schema",
+      "passed": true,
+      "test": "candidate_schema"
+    },
+    {
+      "detail": "Candidate source IDs and SKUs are unique",
+      "passed": true,
+      "test": "candidate_key_uniqueness"
+    },
+    {
+      "detail": "Original blank descriptions stay blank and are held",
+      "passed": true,
+      "test": "missing_description_not_invented"
+    },
+    {
+      "detail": "Unknown or absent units never produce guessed kilograms",
+      "passed": true,
+      "test": "unsupported_unit_not_converted"
+    },
+    {
+      "detail": "No currency conversion or dollar-symbol inference",
+      "passed": true,
+      "test": "foreign_and_ambiguous_currency_held"
+    },
+    {
+      "detail": "Explicit AUD $11.50 is parsed exactly",
+      "passed": true,
+      "test": "exact_cost_parse"
+    },
+    {
+      "detail": "400 g / 1,000 = 0.4 kg",
+      "passed": true,
+      "test": "exact_weight_conversion"
+    },
+    {
+      "detail": "Outdoor remains unmapped for review",
+      "passed": true,
+      "test": "unmapped_category_not_guessed"
+    },
+    {
+      "detail": "Canonical fields and review decisions unchanged; second pass makes 0 changes",
+      "passed": true,
+      "test": "normalization_idempotent"
+    },
+    {
+      "detail": "CSV re-read preserves identifier strings; spreadsheet import must explicitly use Text",
+      "passed": true,
+      "test": "csv_text_identifiers_preserved"
+    },
+    {
+      "detail": "Every generated JSON/CSV byte matches an independent repeat build",
+      "passed": true,
+      "test": "deterministic_reproduction"
+    },
+    {
+      "detail": "963 candidates + 25 review rows = 988 prepared",
+      "passed": true,
+      "test": "exception_partition"
+    },
+    {
+      "detail": "Original 101 prepared records retain their earlier canonical values",
+      "passed": true,
+      "test": "original_prepared_values_retained"
+    }
+  ]
+}

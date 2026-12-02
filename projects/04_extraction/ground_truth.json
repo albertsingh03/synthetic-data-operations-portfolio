@@ -1,0 +1,1151 @@
+{
+  "demo": "SYNTHETIC",
+  "invoices": [
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0001",
+        "invoice_date": "2026-09-01",
+        "supplier": "Synthetic Supplier 01",
+        "currency": "USD",
+        "subtotal": "69.43",
+        "tax": "6.94",
+        "total": "76.37"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-03",
+          "description": "Desk label set",
+          "quantity": "2",
+          "unit_price": "6.70",
+          "line_total": "13.40"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-04",
+          "description": "Notebook bundle",
+          "quantity": "3",
+          "unit_price": "7.53",
+          "line_total": "22.59"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-05",
+          "description": "Packing tape roll",
+          "quantity": "4",
+          "unit_price": "8.36",
+          "line_total": "33.44"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0002",
+        "invoice_date": "2026-09-02",
+        "supplier": "Synthetic Supplier 02",
+        "currency": "USD",
+        "subtotal": "136.82",
+        "tax": "13.68",
+        "total": "150.50"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-04",
+          "description": "Notebook bundle",
+          "quantity": "3",
+          "unit_price": "8.07",
+          "line_total": "24.21"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-05",
+          "description": "Packing tape roll",
+          "quantity": "5",
+          "unit_price": "8.90",
+          "line_total": "44.50"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-06",
+          "description": "Archive storage box",
+          "quantity": "7",
+          "unit_price": "9.73",
+          "line_total": "68.11"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0003",
+        "invoice_date": "2026-09-03",
+        "supplier": "Synthetic Supplier 03",
+        "currency": "USD",
+        "subtotal": "131.85",
+        "tax": "13.19",
+        "total": "145.04"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-05",
+          "description": "Packing tape roll",
+          "quantity": "4",
+          "unit_price": "9.44",
+          "line_total": "37.76"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-06",
+          "description": "Archive storage box",
+          "quantity": "7",
+          "unit_price": "10.27",
+          "line_total": "71.89"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-07",
+          "description": "Cable organiser pack",
+          "quantity": "2",
+          "unit_price": "11.10",
+          "line_total": "22.20"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0004",
+        "invoice_date": "2026-09-04",
+        "supplier": "Synthetic Supplier 04",
+        "currency": "USD",
+        "subtotal": "128.04",
+        "tax": "12.80",
+        "total": "140.84"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-06",
+          "description": "Archive storage box",
+          "quantity": "5",
+          "unit_price": "10.81",
+          "line_total": "54.05"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-07",
+          "description": "Cable organiser pack",
+          "quantity": "1",
+          "unit_price": "11.64",
+          "line_total": "11.64"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-08",
+          "description": "Desk label set",
+          "quantity": "5",
+          "unit_price": "12.47",
+          "line_total": "62.35"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0005",
+        "invoice_date": "2026-09-05",
+        "supplier": "Synthetic Supplier 05",
+        "currency": "USD",
+        "subtotal": "222.83",
+        "tax": "22.28",
+        "total": "245.11"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-07",
+          "description": "Cable organiser pack",
+          "quantity": "6",
+          "unit_price": "12.18",
+          "line_total": "73.08"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-08",
+          "description": "Desk label set",
+          "quantity": "3",
+          "unit_price": "13.01",
+          "line_total": "39.03"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-09",
+          "description": "Notebook bundle",
+          "quantity": "8",
+          "unit_price": "13.84",
+          "line_total": "110.72"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0006",
+        "invoice_date": "2026-09-06",
+        "supplier": "Synthetic Supplier 06",
+        "currency": "USD",
+        "subtotal": "212.38",
+        "tax": "21.24",
+        "total": "233.62"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-08",
+          "description": "Desk label set",
+          "quantity": "7",
+          "unit_price": "13.55",
+          "line_total": "94.85"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-09",
+          "description": "Notebook bundle",
+          "quantity": "5",
+          "unit_price": "14.38",
+          "line_total": "71.90"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-10",
+          "description": "Packing tape roll",
+          "quantity": "3",
+          "unit_price": "15.21",
+          "line_total": "45.63"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0007",
+        "invoice_date": "2026-09-07",
+        "supplier": "",
+        "currency": "USD",
+        "subtotal": "329.09",
+        "tax": "32.91",
+        "total": "362.00"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-09",
+          "description": "Notebook bundle",
+          "quantity": "8",
+          "unit_price": "14.92",
+          "line_total": "119.36"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-10",
+          "description": "Packing tape roll",
+          "quantity": "7",
+          "unit_price": "15.75",
+          "line_total": "110.25"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-11",
+          "description": "Archive storage box",
+          "quantity": "6",
+          "unit_price": "16.58",
+          "line_total": "99.48"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0008",
+        "invoice_date": "2026-09-08",
+        "supplier": "Synthetic Supplier 02",
+        "currency": "USD",
+        "subtotal": "51.36",
+        "tax": "5.14",
+        "total": "56.50"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-10",
+          "description": "Packing tape roll",
+          "quantity": "1",
+          "unit_price": "16.29",
+          "line_total": "16.29"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-11",
+          "description": "Archive storage box",
+          "quantity": "1",
+          "unit_price": "17.12",
+          "line_total": "17.12"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-12",
+          "description": "Cable organiser pack",
+          "quantity": "1",
+          "unit_price": "17.95",
+          "line_total": "17.95"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0009",
+        "invoice_date": "2026-09-09",
+        "supplier": "Synthetic Supplier 03",
+        "currency": "USD",
+        "subtotal": "168.07",
+        "tax": "16.81",
+        "total": "184.88"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-11",
+          "description": "Archive storage box",
+          "quantity": "2",
+          "unit_price": "17.66",
+          "line_total": "35.32"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-12",
+          "description": "Cable organiser pack",
+          "quantity": "3",
+          "unit_price": "18.49",
+          "line_total": "55.47"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-01",
+          "description": "Desk label set",
+          "quantity": "4",
+          "unit_price": "19.32",
+          "line_total": "77.28"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0010",
+        "invoice_date": "2026-09-10",
+        "supplier": "Synthetic Supplier 04",
+        "currency": "USD",
+        "subtotal": "301.22",
+        "tax": "30.12",
+        "total": "331.34"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-12",
+          "description": "Cable organiser pack",
+          "quantity": "3",
+          "unit_price": "19.03",
+          "line_total": "57.09"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-01",
+          "description": "Desk label set",
+          "quantity": "5",
+          "unit_price": "19.86",
+          "line_total": "99.30"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-02",
+          "description": "Notebook bundle",
+          "quantity": "7",
+          "unit_price": "20.69",
+          "line_total": "144.83"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0011",
+        "invoice_date": "2026-09-11",
+        "supplier": "Synthetic Supplier 05",
+        "currency": "USD",
+        "subtotal": "274.33",
+        "tax": "27.43",
+        "total": "301.76"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-01",
+          "description": "Desk label set",
+          "quantity": "4",
+          "unit_price": "20.40",
+          "line_total": "81.60"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-02",
+          "description": "Notebook bundle",
+          "quantity": "7",
+          "unit_price": "21.23",
+          "line_total": "148.61"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-03",
+          "description": "Packing tape roll",
+          "quantity": "2",
+          "unit_price": "22.06",
+          "line_total": "44.12"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0012",
+        "invoice_date": "2026-09-12",
+        "supplier": "Synthetic Supplier 06",
+        "currency": "USD",
+        "subtotal": "248.60",
+        "tax": "24.86",
+        "total": "273.46"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-02",
+          "description": "Notebook bundle",
+          "quantity": "5",
+          "unit_price": "21.77",
+          "line_total": "108.85"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-03",
+          "description": "Packing tape roll",
+          "quantity": "1",
+          "unit_price": "22.60",
+          "line_total": "22.60"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-04",
+          "description": "Archive storage box",
+          "quantity": "5",
+          "unit_price": "23.43",
+          "line_total": "117.15"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0013",
+        "invoice_date": "2026-09-13",
+        "supplier": "Synthetic Supplier 01",
+        "currency": "USD",
+        "subtotal": "409.15",
+        "tax": "40.92",
+        "total": "450.07"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-03",
+          "description": "Packing tape roll",
+          "quantity": "6",
+          "unit_price": "23.14",
+          "line_total": "138.84"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-04",
+          "description": "Archive storage box",
+          "quantity": "3",
+          "unit_price": "23.97",
+          "line_total": "71.91"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-05",
+          "description": "Cable organiser pack",
+          "quantity": "8",
+          "unit_price": "24.80",
+          "line_total": "198.40"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0014",
+        "invoice_date": "2026-09-14",
+        "supplier": "Synthetic Supplier 02",
+        "currency": "USD",
+        "subtotal": "376.78",
+        "tax": "37.68",
+        "total": "419.46"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-04",
+          "description": "Archive storage box",
+          "quantity": "7",
+          "unit_price": "24.51",
+          "line_total": "171.57"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-05",
+          "description": "Cable organiser pack",
+          "quantity": "5",
+          "unit_price": "25.34",
+          "line_total": "126.70"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-06",
+          "description": "Desk label set",
+          "quantity": "3",
+          "unit_price": "26.17",
+          "line_total": "78.51"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0015",
+        "invoice_date": "2026-09-15",
+        "supplier": "Synthetic Supplier 03",
+        "currency": "USD",
+        "subtotal": "559.25",
+        "tax": "55.93",
+        "total": "615.18"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-05",
+          "description": "Cable organiser pack",
+          "quantity": "8",
+          "unit_price": "25.88",
+          "line_total": "207.04"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-06",
+          "description": "Desk label set",
+          "quantity": "7",
+          "unit_price": "26.71",
+          "line_total": "186.97"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-07",
+          "description": "Notebook bundle",
+          "quantity": "6",
+          "unit_price": "27.54",
+          "line_total": "165.24"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0016",
+        "invoice_date": "2026-09-16",
+        "supplier": "Synthetic Supplier 04",
+        "currency": "USD",
+        "subtotal": "84.24",
+        "tax": "8.42",
+        "total": "92.66"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-06",
+          "description": "Desk label set",
+          "quantity": "1",
+          "unit_price": "27.25",
+          "line_total": "27.25"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-07",
+          "description": "Notebook bundle",
+          "quantity": "1",
+          "unit_price": "28.08",
+          "line_total": "28.08"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-08",
+          "description": "Packing tape roll",
+          "quantity": "1",
+          "unit_price": "28.91",
+          "line_total": "28.91"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0017",
+        "invoice_date": "2026-09-17",
+        "supplier": "Synthetic Supplier 05",
+        "currency": "USD",
+        "subtotal": "266.71",
+        "tax": "26.67",
+        "total": "293.38"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-07",
+          "description": "Notebook bundle",
+          "quantity": "2",
+          "unit_price": "28.62",
+          "line_total": "57.24"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-08",
+          "description": "Packing tape roll",
+          "quantity": "3",
+          "unit_price": "29.45",
+          "line_total": "88.35"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-09",
+          "description": "Archive storage box",
+          "quantity": "4",
+          "unit_price": "30.28",
+          "line_total": "121.12"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0018",
+        "invoice_date": "2026-09-18",
+        "supplier": "Synthetic Supplier 06",
+        "currency": "USD",
+        "subtotal": "465.62",
+        "tax": "46.56",
+        "total": "512.18"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-08",
+          "description": "Packing tape roll",
+          "quantity": "3",
+          "unit_price": "29.99",
+          "line_total": "89.97"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-09",
+          "description": "Archive storage box",
+          "quantity": "5",
+          "unit_price": "30.82",
+          "line_total": "154.10"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-10",
+          "description": "Cable organiser pack",
+          "quantity": "7",
+          "unit_price": "31.65",
+          "line_total": "221.55"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0019",
+        "invoice_date": "2026-09-19",
+        "supplier": "Synthetic Supplier 01",
+        "currency": "USD",
+        "subtotal": "416.81",
+        "tax": "41.68",
+        "total": "458.49"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-09",
+          "description": "Archive storage box",
+          "quantity": "4",
+          "unit_price": "31.36",
+          "line_total": "125.44"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-10",
+          "description": "Cable organiser pack",
+          "quantity": "7",
+          "unit_price": "32.19",
+          "line_total": "225.33"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-11",
+          "description": "Desk label set",
+          "quantity": "2",
+          "unit_price": "33.02",
+          "line_total": "66.04"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0020",
+        "invoice_date": "2026-09-20",
+        "supplier": "Synthetic Supplier 02",
+        "currency": "USD",
+        "subtotal": "369.16",
+        "tax": "36.92",
+        "total": "406.08"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-10",
+          "description": "Cable organiser pack",
+          "quantity": "5",
+          "unit_price": "32.73",
+          "line_total": "163.65"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-11",
+          "description": "Desk label set",
+          "quantity": "1",
+          "unit_price": "33.56",
+          "line_total": "33.56"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-12",
+          "description": "Notebook bundle",
+          "quantity": "5",
+          "unit_price": "34.39",
+          "line_total": "171.95"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0021",
+        "invoice_date": "2026-13-45",
+        "supplier": "Synthetic Supplier 03",
+        "currency": "USD",
+        "subtotal": "595.47",
+        "tax": "59.55",
+        "total": "655.02"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-11",
+          "description": "Desk label set",
+          "quantity": "6",
+          "unit_price": "34.10",
+          "line_total": "204.60"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-12",
+          "description": "Notebook bundle",
+          "quantity": "3",
+          "unit_price": "34.93",
+          "line_total": "104.79"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-01",
+          "description": "Packing tape roll",
+          "quantity": "8",
+          "unit_price": "35.76",
+          "line_total": "286.08"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0022",
+        "invoice_date": "2026-09-22",
+        "supplier": "Synthetic Supplier 04",
+        "currency": "USD",
+        "subtotal": "445.18",
+        "tax": "44.52",
+        "total": "489.70"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-12",
+          "description": "Notebook bundle",
+          "quantity": "7",
+          "unit_price": "35.47",
+          "line_total": "248.29"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-01",
+          "description": "Packing tape roll",
+          "quantity": "5",
+          "unit_price": "36.30",
+          "line_total": "181.50"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-02",
+          "description": "Archive storage box",
+          "quantity": "3",
+          "unit_price": "5.13",
+          "line_total": "15.39"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0023",
+        "invoice_date": "2026-09-23",
+        "supplier": "Synthetic Supplier 05",
+        "currency": "USD",
+        "subtotal": "117.41",
+        "tax": "11.74",
+        "total": "129.15"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-01",
+          "description": "Packing tape roll",
+          "quantity": "8",
+          "unit_price": "4.84",
+          "line_total": "38.72"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-02",
+          "description": "Archive storage box",
+          "quantity": "7",
+          "unit_price": "5.67",
+          "line_total": "39.69"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-03",
+          "description": "Cable organiser pack",
+          "quantity": "6",
+          "unit_price": "6.50",
+          "line_total": "39.00"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0024",
+        "invoice_date": "2026-09-24",
+        "supplier": "Synthetic Supplier 06",
+        "currency": "USD",
+        "subtotal": "21.12",
+        "tax": "2.11",
+        "total": "23.23"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-02",
+          "description": "Archive storage box",
+          "quantity": "1",
+          "unit_price": "6.21",
+          "line_total": "6.21"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-03",
+          "description": "Cable organiser pack",
+          "quantity": "1",
+          "unit_price": "7.04",
+          "line_total": "7.04"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-04",
+          "description": "Desk label set",
+          "quantity": "1",
+          "unit_price": "7.87",
+          "line_total": "7.87"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0025",
+        "invoice_date": "2026-09-25",
+        "supplier": "Synthetic Supplier 01",
+        "currency": "USD",
+        "subtotal": "77.35",
+        "tax": "7.74",
+        "total": "85.09"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-03",
+          "description": "Cable organiser pack",
+          "quantity": "2",
+          "unit_price": "7.58",
+          "line_total": "15.16"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-04",
+          "description": "Desk label set",
+          "quantity": "3",
+          "unit_price": "8.41",
+          "line_total": "25.23"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-05",
+          "description": "Notebook bundle",
+          "quantity": "4",
+          "unit_price": "9.24",
+          "line_total": "36.96"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0026",
+        "invoice_date": "2026-09-26",
+        "supplier": "Synthetic Supplier 02",
+        "currency": "USD",
+        "subtotal": "150.02",
+        "tax": "15.00",
+        "total": "165.02"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-04",
+          "description": "Desk label set",
+          "quantity": "3",
+          "unit_price": "8.95",
+          "line_total": "26.85"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-05",
+          "description": "Notebook bundle",
+          "quantity": "5",
+          "unit_price": "9.78",
+          "line_total": "48.90"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-06",
+          "description": "Packing tape roll",
+          "quantity": "7",
+          "unit_price": "10.61",
+          "line_total": "74.27"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0027",
+        "invoice_date": "2026-09-27",
+        "supplier": "Synthetic Supplier 03",
+        "currency": "USD",
+        "subtotal": "143.29",
+        "tax": "14.33",
+        "total": "157.62"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-05",
+          "description": "Notebook bundle",
+          "quantity": "4",
+          "unit_price": "10.32",
+          "line_total": "41.28"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-06",
+          "description": "Packing tape roll",
+          "quantity": "7",
+          "unit_price": "11.15",
+          "line_total": "78.05"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-07",
+          "description": "Archive storage box",
+          "quantity": "2",
+          "unit_price": "11.98",
+          "line_total": "23.96"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0028",
+        "invoice_date": "2026-09-28",
+        "supplier": "Synthetic Supplier 04",
+        "currency": "USD",
+        "subtotal": "137.72",
+        "tax": "TBD",
+        "total": "151.49"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-06",
+          "description": "Packing tape roll",
+          "quantity": "5",
+          "unit_price": "11.69",
+          "line_total": "58.45"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-07",
+          "description": "Archive storage box",
+          "quantity": "1",
+          "unit_price": "12.52",
+          "line_total": "12.52"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-08",
+          "description": "Cable organiser pack",
+          "quantity": "5",
+          "unit_price": "13.35",
+          "line_total": "66.75"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "A",
+        "invoice_id": "SYN-INV-0029",
+        "invoice_date": "2026-09-29",
+        "supplier": "Synthetic Supplier 05",
+        "currency": "USD",
+        "subtotal": "237.79",
+        "tax": "23.78",
+        "total": "261.57"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-07",
+          "description": "Archive storage box",
+          "quantity": "6",
+          "unit_price": "13.06",
+          "line_total": "78.36"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-08",
+          "description": "Cable organiser pack",
+          "quantity": "3",
+          "unit_price": "13.89",
+          "line_total": "41.67"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-09",
+          "description": "Desk label set",
+          "quantity": "8",
+          "unit_price": "14.72",
+          "line_total": "117.76"
+        }
+      ]
+    },
+    {
+      "header": {
+        "layout": "B",
+        "invoice_id": "SYN-INV-0030",
+        "invoice_date": "2026-09-30",
+        "supplier": "Synthetic Supplier 06",
+        "currency": "USD",
+        "subtotal": "225.58",
+        "tax": "22.56",
+        "total": "248.14"
+      },
+      "lines": [
+        {
+          "line_number": "1",
+          "item_code": "SYN-ITEM-08",
+          "description": "Cable organiser pack",
+          "quantity": "7",
+          "unit_price": "14.43",
+          "line_total": "101.01"
+        },
+        {
+          "line_number": "2",
+          "item_code": "SYN-ITEM-09",
+          "description": "Desk label set",
+          "quantity": "5",
+          "unit_price": "15.26",
+          "line_total": "76.30"
+        },
+        {
+          "line_number": "3",
+          "item_code": "SYN-ITEM-10",
+          "description": "Notebook bundle",
+          "quantity": "3",
+          "unit_price": "16.09",
+          "line_total": "48.27"
+        }
+      ]
+    }
+  ],
+  "seeded_exceptions": {
+    "SYN-INV-0007": "MISSING_SUPPLIER",
+    "SYN-INV-0014": "TOTAL_MISMATCH",
+    "SYN-INV-0021": "INVALID_DATE",
+    "SYN-INV-0028": "INVALID_TAX"
+  }
+}

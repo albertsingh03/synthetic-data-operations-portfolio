@@ -1,0 +1,28 @@
+{
+  "actual_approvals": 0,
+  "events_recorded": 50,
+  "exception_reasons": {
+    "MISSING_OWNER": 5
+  },
+  "exception_request_amount_usd": "3800.00",
+  "exceptions_queued": 5,
+  "mock_tasks_created": 45,
+  "policy_sha256": "6a439ad8d272d2cf1512393fe40d21d464f6aa46f10ffb131fa77f0f221c7269",
+  "policy_version": "mock-policy-v1",
+  "purchases_made": 0,
+  "real_messages_sent": 0,
+  "requests_processed": 50,
+  "synthetic": true,
+  "task_request_amount_usd": "66850.00",
+  "tasks_by_band": {
+    "DIRECTOR": 10,
+    "LEAD": 15,
+    "MANAGER": 20
+  },
+  "tasks_by_department": {
+    "Facilities": 15,
+    "IT": 15,
+    "Operations": 15
+  },
+  "total_request_amount_usd": "70650.00"
+}

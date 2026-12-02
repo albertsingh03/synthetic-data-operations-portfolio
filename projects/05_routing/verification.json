@@ -1,0 +1,133 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "idempotent_rerun",
+      "detail": "Second run: 0 new outcomes, 50 skipped; state, task, exception, event and metric bytes unchanged",
+      "passed": true
+    },
+    {
+      "check": "unsorted_input_idempotency",
+      "detail": "Reversed input also keeps byte-identical state/CSV/metric files on rerun; result exports use stable source-ID ordering",
+      "passed": true
+    },
+    {
+      "check": "all_source_ids_preserved_once",
+      "detail": "50 source IDs each appear in one task or exception",
+      "passed": true
+    },
+    {
+      "check": "event_reconciliation",
+      "detail": "50 unique request events and sequences 1..50",
+      "passed": true
+    },
+    {
+      "check": "outcome_counts",
+      "detail": "45 mock tasks plus 5 missing-owner exceptions equals 50 requests",
+      "passed": true
+    },
+    {
+      "check": "no_real_actions",
+      "detail": "Outputs are review requests only; no network integration exists",
+      "passed": true
+    },
+    {
+      "check": "amount_reconciliation",
+      "detail": "US$66,850 routed + US$3,800 queued = US$70,650 source request value; no spending occurred",
+      "passed": true
+    },
+    {
+      "check": "exported_csv_reconciliation",
+      "detail": "Actual delivered CSVs retain all 50 IDs, 45 tasks, 5 exceptions, 50 events and US$70,650 total request value",
+      "passed": true
+    },
+    {
+      "check": "boundary_0.01",
+      "detail": "US$0.01 routes to LEAD",
+      "passed": true
+    },
+    {
+      "check": "boundary_499.99",
+      "detail": "US$499.99 routes to LEAD",
+      "passed": true
+    },
+    {
+      "check": "boundary_500.00",
+      "detail": "US$500.00 routes to LEAD",
+      "passed": true
+    },
+    {
+      "check": "boundary_500.01",
+      "detail": "US$500.01 routes to MANAGER",
+      "passed": true
+    },
+    {
+      "check": "boundary_1999.99",
+      "detail": "US$1999.99 routes to MANAGER",
+      "passed": true
+    },
+    {
+      "check": "boundary_2000.00",
+      "detail": "US$2000.00 routes to MANAGER",
+      "passed": true
+    },
+    {
+      "check": "boundary_2000.01",
+      "detail": "US$2000.01 routes to DIRECTOR",
+      "passed": true
+    },
+    {
+      "check": "missing_owner_queues",
+      "detail": "Missing configured owner never falls through to another owner",
+      "passed": true
+    },
+    {
+      "check": "interruption_checkpoint",
+      "detail": "Stopped after 17 atomic task/event commits, before CSV export",
+      "passed": true
+    },
+    {
+      "check": "retry_matches_clean_run",
+      "detail": "Resume adds remaining 33; all final output bytes match uninterrupted run",
+      "passed": true
+    },
+    {
+      "check": "changed_request_fails_closed",
+      "detail": "Changed fingerprint for an existing ID is rejected before writes",
+      "passed": true
+    },
+    {
+      "check": "changed_policy_fails_closed",
+      "detail": "Policy changes require a separate isolated state; no implicit migration",
+      "passed": true
+    },
+    {
+      "check": "reject_invalid_amount_0",
+      "detail": "Invalid amount produces an explicit error",
+      "passed": true
+    },
+    {
+      "check": "reject_invalid_amount_-1",
+      "detail": "Invalid amount produces an explicit error",
+      "passed": true
+    },
+    {
+      "check": "reject_invalid_amount_500.001",
+      "detail": "Invalid amount produces an explicit error",
+      "passed": true
+    },
+    {
+      "check": "reject_invalid_amount_NaN",
+      "detail": "Invalid amount produces an explicit error",
+      "passed": true
+    },
+    {
+      "check": "reject_invalid_amount_abc",
+      "detail": "Invalid amount produces an explicit error",
+      "passed": true
+    }
+  ],
+  "checks_passed": 25,
+  "checks_total": 25,
+  "synthetic": true
+}

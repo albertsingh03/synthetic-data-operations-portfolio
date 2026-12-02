@@ -1,0 +1,5 @@
+week_start,predicted_tickets,primary_model,validation_selected_model,candidate_comparison_tickets,synthetic,interval
+2026-10-26,322,last_value_naive,trend_annual_regression,319,true,not calibrated
+2026-11-02,322,last_value_naive,trend_annual_regression,325,true,not calibrated
+2026-11-09,322,last_value_naive,trend_annual_regression,330,true,not calibrated
+2026-11-16,322,last_value_naive,trend_annual_regression,336,true,not calibrated

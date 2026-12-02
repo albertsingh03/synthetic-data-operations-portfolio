@@ -1,0 +1,1796 @@
+{
+  "label": "Synthetic 4-week portfolio demonstration; AUD; excludes tax, returns and operating expenses",
+  "sales": [
+    {
+      "week": 1,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 22.0,
+      "cogs_aud": 13.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 49.0,
+      "cogs_aud": 29.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 81.0,
+      "cogs_aud": 48.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 118.0,
+      "cogs_aud": 70.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 22.0,
+      "cogs_aud": 13.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 49.0,
+      "cogs_aud": 29.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 81.0,
+      "cogs_aud": 48.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 118.0,
+      "cogs_aud": 70.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 22.0,
+      "cogs_aud": 13.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 49.0,
+      "cogs_aud": 29.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 81.0,
+      "cogs_aud": 48.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 118.0,
+      "cogs_aud": 70.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 22.0,
+      "cogs_aud": 13.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 49.0,
+      "cogs_aud": 29.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 81.0,
+      "cogs_aud": 48.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 118.0,
+      "cogs_aud": 70.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 51.0,
+      "cogs_aud": 30.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 78.0,
+      "cogs_aud": 46.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 22.0,
+      "cogs_aud": 13.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 49.0,
+      "cogs_aud": 29.4
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 3,
+      "sales_aud": 81.0,
+      "cogs_aud": 48.6
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 4,
+      "sales_aud": 118.0,
+      "cogs_aud": 70.8
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 1,
+      "sales_aud": 12.0,
+      "cogs_aud": 7.2
+    },
+    {
+      "week": 1,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 2,
+      "sales_aud": 29.0,
+      "cogs_aud": 17.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 44.0,
+      "cogs_aud": 26.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 73.5,
+      "cogs_aud": 44.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 108.0,
+      "cogs_aud": 64.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 29.5,
+      "cogs_aud": 17.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 44.0,
+      "cogs_aud": 26.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 73.5,
+      "cogs_aud": 44.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 108.0,
+      "cogs_aud": 64.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 29.5,
+      "cogs_aud": 17.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 44.0,
+      "cogs_aud": 26.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 73.5,
+      "cogs_aud": 44.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 108.0,
+      "cogs_aud": 64.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 29.5,
+      "cogs_aud": 17.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 44.0,
+      "cogs_aud": 26.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 73.5,
+      "cogs_aud": 44.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 108.0,
+      "cogs_aud": 64.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 29.5,
+      "cogs_aud": 17.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 68.0,
+      "cogs_aud": 40.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 19.5,
+      "cogs_aud": 11.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 44.0,
+      "cogs_aud": 26.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 73.5,
+      "cogs_aud": 44.1
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 4,
+      "sales_aud": 108.0,
+      "cogs_aud": 64.8
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 1,
+      "sales_aud": 29.5,
+      "cogs_aud": 17.7
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 2,
+      "sales_aud": 24.0,
+      "cogs_aud": 14.4
+    },
+    {
+      "week": 2,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 3,
+      "sales_aud": 43.5,
+      "cogs_aud": 26.1
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 66.0,
+      "cogs_aud": 39.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 98.0,
+      "cogs_aud": 58.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 27.0,
+      "cogs_aud": 16.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 59.0,
+      "cogs_aud": 35.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 66.0,
+      "cogs_aud": 39.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 98.0,
+      "cogs_aud": 58.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 27.0,
+      "cogs_aud": 16.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 59.0,
+      "cogs_aud": 35.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 66.0,
+      "cogs_aud": 39.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 98.0,
+      "cogs_aud": 58.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 27.0,
+      "cogs_aud": 16.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 59.0,
+      "cogs_aud": 35.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 66.0,
+      "cogs_aud": 39.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 98.0,
+      "cogs_aud": 58.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 27.0,
+      "cogs_aud": 16.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 59.0,
+      "cogs_aud": 35.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 17.0,
+      "cogs_aud": 10.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 39.0,
+      "cogs_aud": 23.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 66.0,
+      "cogs_aud": 39.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 98.0,
+      "cogs_aud": 58.8
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 1,
+      "sales_aud": 27.0,
+      "cogs_aud": 16.2
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 2,
+      "sales_aud": 59.0,
+      "cogs_aud": 35.4
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 3,
+      "sales_aud": 36.0,
+      "cogs_aud": 21.6
+    },
+    {
+      "week": 3,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 4,
+      "sales_aud": 58.0,
+      "cogs_aud": 34.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 88.0,
+      "cogs_aud": 52.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 24.5,
+      "cogs_aud": 14.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 54.0,
+      "cogs_aud": 32.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 88.5,
+      "cogs_aud": 53.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 88.0,
+      "cogs_aud": 52.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 24.5,
+      "cogs_aud": 14.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 54.0,
+      "cogs_aud": 32.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 88.5,
+      "cogs_aud": 53.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 88.0,
+      "cogs_aud": 52.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 24.5,
+      "cogs_aud": 14.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 54.0,
+      "cogs_aud": 32.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 88.5,
+      "cogs_aud": 53.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-011",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-012",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-013",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 88.0,
+      "cogs_aud": 52.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-014",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 24.5,
+      "cogs_aud": 14.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-015",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 54.0,
+      "cogs_aud": 32.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-016",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 88.5,
+      "cogs_aud": 53.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-017",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-018",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-019",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-020",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-001",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-002",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-003",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 34.0,
+      "cogs_aud": 20.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-004",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 58.5,
+      "cogs_aud": 35.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-005",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 88.0,
+      "cogs_aud": 52.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-006",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 24.5,
+      "cogs_aud": 14.7
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-007",
+      "category": "Stationery",
+      "quantity": 2,
+      "sales_aud": 54.0,
+      "cogs_aud": 32.4
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-008",
+      "category": "Storage",
+      "quantity": 3,
+      "sales_aud": 88.5,
+      "cogs_aud": 53.1
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-009",
+      "category": "Home",
+      "quantity": 4,
+      "sales_aud": 48.0,
+      "cogs_aud": 28.8
+    },
+    {
+      "week": 4,
+      "sku": "DEMO-010",
+      "category": "Kitchen",
+      "quantity": 1,
+      "sales_aud": 14.5,
+      "cogs_aud": 8.7
+    }
+  ],
+  "inventory": [
+    {
+      "sku": "DEMO-001",
+      "opening": 35,
+      "received": 5,
+      "sold": 30,
+      "closing": 10,
+      "reorder_point": 10,
+      "action": "Review replenishment"
+    },
+    {
+      "sku": "DEMO-002",
+      "opening": 36,
+      "received": 6,
+      "sold": 30,
+      "closing": 12,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-003",
+      "opening": 37,
+      "received": 7,
+      "sold": 30,
+      "closing": 14,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-004",
+      "opening": 38,
+      "received": 8,
+      "sold": 30,
+      "closing": 16,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-005",
+      "opening": 39,
+      "received": 9,
+      "sold": 30,
+      "closing": 18,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-006",
+      "opening": 40,
+      "received": 5,
+      "sold": 30,
+      "closing": 15,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-007",
+      "opening": 41,
+      "received": 6,
+      "sold": 30,
+      "closing": 17,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-008",
+      "opening": 42,
+      "received": 7,
+      "sold": 30,
+      "closing": 19,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-009",
+      "opening": 43,
+      "received": 8,
+      "sold": 30,
+      "closing": 21,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-010",
+      "opening": 44,
+      "received": 9,
+      "sold": 30,
+      "closing": 23,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-011",
+      "opening": 35,
+      "received": 5,
+      "sold": 20,
+      "closing": 20,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-012",
+      "opening": 36,
+      "received": 6,
+      "sold": 20,
+      "closing": 22,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-013",
+      "opening": 37,
+      "received": 7,
+      "sold": 20,
+      "closing": 24,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-014",
+      "opening": 38,
+      "received": 8,
+      "sold": 20,
+      "closing": 26,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-015",
+      "opening": 39,
+      "received": 9,
+      "sold": 20,
+      "closing": 28,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-016",
+      "opening": 40,
+      "received": 5,
+      "sold": 20,
+      "closing": 25,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-017",
+      "opening": 41,
+      "received": 6,
+      "sold": 20,
+      "closing": 27,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-018",
+      "opening": 42,
+      "received": 7,
+      "sold": 20,
+      "closing": 29,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-019",
+      "opening": 43,
+      "received": 8,
+      "sold": 20,
+      "closing": 31,
+      "reorder_point": 10,
+      "action": "Monitor"
+    },
+    {
+      "sku": "DEMO-020",
+      "opening": 44,
+      "received": 9,
+      "sold": 20,
+      "closing": 33,
+      "reorder_point": 10,
+      "action": "Monitor"
+    }
+  ],
+  "summary": {
+    "transactions": 200,
+    "units": 500,
+    "sales_aud": 9825.0,
+    "cogs_aud": 5895.0,
+    "replenishment_reviews": 1,
+    "gross_profit_aud": 3930.0,
+    "gross_margin": 0.4
+  }
+}

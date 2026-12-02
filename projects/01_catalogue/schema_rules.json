@@ -1,0 +1,41 @@
+{
+  "category_aliases": {
+    "home": "Home",
+    "homeware": "Home",
+    "kitchen": "Kitchen",
+    "kitchenware": "Kitchen",
+    "office": "Stationery",
+    "stationery": "Stationery",
+    "storage": "Storage",
+    "storage & organisation": "Storage"
+  },
+  "csv_import_note": "Import source_id, sku and raw_row_id as text in spreadsheet software. CSV does not enforce spreadsheet cell types.",
+  "deduplication": "Remove only a repeat of the complete six-field source record. Preserve all non-identical records, including duplicate source IDs and conflicting SKUs.",
+  "field_rules": {
+    "category": "One of Home, Kitchen, Stationery, Storage using the explicit alias map",
+    "cost_aud": "Decimal AUD amount, no more than 2 decimal places, nonnegative",
+    "description": "Nonblank text; trim only",
+    "sku": "Text matching SKU- followed by four digits; duplicate SKUs are held",
+    "source_id": "Nonblank text; conflicting duplicate source IDs are held",
+    "weight_kg": "Positive decimal kilograms, converted only from explicit g or kg"
+  },
+  "label": "SYNTHETIC DEMONSTRATION - not client work",
+  "required_fields": [
+    "source_id",
+    "sku",
+    "description",
+    "category",
+    "cost_aud",
+    "weight_kg"
+  ],
+  "review_policy": "Prepared output retains every non-identical source record. Only zero-issue rows enter import_candidates.csv. No missing values, exchange rates or category matches are guessed.",
+  "source_contract": {
+    "currency_rule": "Bare numeric values are AUD under this synthetic source contract; only explicit AUD prefixes are accepted. An unqualified dollar symbol or another currency is held for review.",
+    "numeric_cost_currency": "AUD",
+    "weight_units": [
+      "g",
+      "kg"
+    ]
+  },
+  "target": "Demo CSV schema v1; not a tested SAP or other production import interface"
+}

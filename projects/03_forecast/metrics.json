@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-10-25",
+  "candidate_comparison_forecast_total_next_four_weeks": 1310,
+  "dependencies": {
+    "Pillow": "12.3.0",
+    "numpy": "2.3.5"
+  },
+  "development_weeks": 100,
+  "final_holdout": {
+    "last_value_naive": {
+      "absolute_error_total": 55,
+      "actual_total": 1295,
+      "mae_tickets": 13.75,
+      "wape": 0.04247104247104247,
+      "weeks": 4
+    },
+    "seasonal_naive_52": {
+      "absolute_error_total": 247,
+      "actual_total": 1295,
+      "mae_tickets": 61.75,
+      "wape": 0.19073359073359072,
+      "weeks": 4
+    },
+    "trend_annual_regression": {
+      "absolute_error_total": 93,
+      "actual_total": 1295,
+      "mae_tickets": 23.25,
+      "wape": 0.07181467181467181,
+      "weeks": 4
+    }
+  },
+  "forecast_next_four_weeks": [
+    {
+      "candidate_comparison_tickets": 319,
+      "tickets": 322,
+      "week_start": "2026-10-26"
+    },
+    {
+      "candidate_comparison_tickets": 325,
+      "tickets": 322,
+      "week_start": "2026-11-02"
+    },
+    {
+      "candidate_comparison_tickets": 330,
+      "tickets": 322,
+      "week_start": "2026-11-09"
+    },
+    {
+      "candidate_comparison_tickets": 336,
+      "tickets": 322,
+      "week_start": "2026-11-16"
+    }
+  ],
+  "forecast_total_next_four_weeks": 1288,
+  "forecast_weeks": 4,
+  "generator": "Rounded nonnegative counts from level 205, trend +1.1 per week, annual sine amplitude 36, second-harmonic cosine amplitude 16, uniform noise [-15,15], and +38 incident counts at zero-based weeks 28,69,91. This is a controlled demonstration, not an empirical demand process.",
+  "history_end": "2026-10-19",
+  "history_start": "2024-10-28",
+  "history_weeks": 104,
+  "holdout_weeks": 4,
+  "limits": [
+    "All observations are generated; no client data or client outcome is represented.",
+    "Two synthetic years and a four-week holdout cannot establish robust real-world performance.",
+    "No calibrated prediction intervals, staffing decisions, holiday effects or causal claims.",
+    "Validation selection never uses holdout errors. The subsequent decision to retain a simpler baseline does use the final comparison and is disclosed.",
+    "The held-out comparison is not an unbiased evaluation of the final retention decision.",
+    "Future forecasts use all 104 observations after evaluation; the optional regression comparison refits coefficients. Future accuracy is unknown."
+  ],
+  "methods": {
+    "last_value_naive": "Repeat the last observed weekly count for all four horizon weeks.",
+    "seasonal_naive_52": "Repeat the corresponding weekly counts from 52 weeks earlier.",
+    "trend_annual_regression": "Least squares on intercept, linear week trend and annual sine/cosine terms; fit only the available chronological training prefix."
+  },
+  "primary_forecast_model": "last_value_naive",
+  "primary_forecast_model_label": "Last-value naive",
+  "retention_decision": "After viewing the final comparison, retain the lower-error simple baseline when it matches or beats the validation-selected candidate. No model form, features or parameters are tuned to holdout errors.",
+  "retention_evaluation_limit": "The holdout informed the retention decision. Reported holdout scores are comparison evidence, not a fresh unbiased evaluation of that final decision.",
+  "rounding": "Predictions rounded to whole tickets and floored at zero.",
+  "seed": 20261025,
+  "selected_model": "trend_annual_regression",
+  "selected_model_label": "Trend + annual regression",
+  "selected_model_role": "Frozen pre-holdout validation choice; not necessarily the primary future forecast.",
+  "selection_rule": "Lowest pooled validation WAPE over weeks 81-100; ties within 1e-12 prefer last-value naive, then seasonal naive, then regression.",
+  "synthetic": true,
+  "unit": "service-desk tickets per week",
+  "validation": {
+    "last_value_naive": {
+      "absolute_error_total": 435,
+      "actual_total": 5445,
+      "mae_tickets": 21.75,
+      "wape": 0.07988980716253444,
+      "weeks": 20
+    },
+    "seasonal_naive_52": {
+      "absolute_error_total": 1169,
+      "actual_total": 5445,
+      "mae_tickets": 58.45,
+      "wape": 0.21469237832874197,
+      "weeks": 20
+    },
+    "trend_annual_regression": {
+      "absolute_error_total": 248,
+      "actual_total": 5445,
+      "mae_tickets": 12.4,
+      "wape": 0.045546372819100095,
+      "weeks": 20
+    }
+  },
+  "validation_origins_training_weeks": [
+    80,
+    84,
+    88,
+    92,
+    96
+  ]
+}

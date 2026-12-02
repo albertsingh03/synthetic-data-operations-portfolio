@@ -1,0 +1,5 @@
+week,sale_transactions,gross_units,returned_units,net_units_sold,gross_sales_aud,refunds_aud,net_revenue_aud,gross_cogs_aud,cost_reversal_aud,net_cogs_aud,gross_profit_aud,gross_margin_fraction,synthetic
+1,50,123,0,123,2581.00,0.00,2581.00,1548.60,0.00,1548.60,1032.40,0.4,TRUE
+2,50,125,3,122,2427.50,71.00,2356.50,1456.50,42.60,1413.90,942.60,0.4,TRUE
+3,50,127,3,124,2394.00,43.50,2350.50,1436.40,26.10,1410.30,940.20,0.4,TRUE
+4,50,125,2,123,2422.50,46.50,2376.00,1453.50,27.90,1425.60,950.40,0.4,TRUE

@@ -1,0 +1,98 @@
+{
+  "artifact_sha256": {
+    "README.txt": "590c11420b9b9a7a1d7f73cd8a15cc1e877652d0300564e21dd5b65dff055bae",
+    "case_study.json": "b925e0a85726a1763acbddcfd72ed9df8246b0d652a2dfd8d537878d2b8778d2",
+    "evaluation.png": "d258cfbced75d6a0d7fb681f878093a47ad1586e64ac1f859f3b5512a5ef8609",
+    "forecast_overview.png": "3b33173d5a95423ecf840c56ec59909aafa698fa10b87460ea6c6bd40f37c7d9",
+    "holdout_predictions.csv": "b7cf5ec85185ae7b351ad917a209de8c21001f341157f9b91dd51bd1a6c6e74b",
+    "metrics.json": "0a9edf289efece2110e5c789b9ca8b2139b16f372192cfd44395d64c6c117dfb",
+    "next_four_weeks.csv": "b2e4fd463a312ecbf5c4cfbdf8abd656b75457cc7a61cfa8358e9543b7554853",
+    "validation_predictions.csv": "cf8ef4b567445acfd9df0f0e774302ca34f86d6d0cd95bde675f4fb07dd8f4d8",
+    "weekly_demand.csv": "34bf66ff9a9d93348da8f61fbd1e34b7ea6b887434d7adf8c7b4dbd688596f57"
+  },
+  "checks": [
+    {
+      "check": "104 consecutive Monday observations",
+      "evidence": "104 weeks from 2024-10-28 to 2026-10-19",
+      "passed": true
+    },
+    {
+      "check": "Nonnegative integer observations and predictions",
+      "evidence": "Count-valued source and all three holdout prediction series",
+      "passed": true
+    },
+    {
+      "check": "Chronological validation boundaries",
+      "evidence": "5 folds x 4 targets x 3 models; every target precedes final holdout",
+      "passed": true
+    },
+    {
+      "check": "Holdout cannot change model selection",
+      "evidence": "Replacing all four holdout observations by +10,000 leaves selection and validation metrics unchanged",
+      "passed": true
+    },
+    {
+      "check": "Holdout cannot change fitted holdout predictions",
+      "evidence": "All three predictors receive only the first 100 observations",
+      "passed": true
+    },
+    {
+      "check": "Independent holdout metric recomputation: last_value_naive",
+      "evidence": "Read 4 exported CSV rows; absolute error total 55",
+      "passed": true
+    },
+    {
+      "check": "Independent holdout metric recomputation: seasonal_naive_52",
+      "evidence": "Read 4 exported CSV rows; absolute error total 247",
+      "passed": true
+    },
+    {
+      "check": "Independent holdout metric recomputation: trend_annual_regression",
+      "evidence": "Read 4 exported CSV rows; absolute error total 93",
+      "passed": true
+    },
+    {
+      "check": "Independent validation metric recomputation: last_value_naive",
+      "evidence": "20 exported validation targets; same population for every model",
+      "passed": true
+    },
+    {
+      "check": "Independent validation metric recomputation: seasonal_naive_52",
+      "evidence": "20 exported validation targets; same population for every model",
+      "passed": true
+    },
+    {
+      "check": "Independent validation metric recomputation: trend_annual_regression",
+      "evidence": "20 exported validation targets; same population for every model",
+      "passed": true
+    },
+    {
+      "check": "Baseline fallback and tie rule",
+      "evidence": "A better seasonal baseline is retained; exact ties prefer last-value naive",
+      "passed": true
+    },
+    {
+      "check": "Four future weeks with no observed target leakage",
+      "evidence": "2026-10-26 through 2026-11-16; future accuracy not measured",
+      "passed": true
+    },
+    {
+      "check": "Primary baseline and optional candidate are separated",
+      "evidence": "Last-value naive is retained after the held-out comparison; validation candidate is separately labelled and the decision's evaluation limit is explicit",
+      "passed": true
+    },
+    {
+      "check": "Deterministic complete rerun",
+      "evidence": "All 9 generated CSV/JSON/PNG/text payloads are byte-identical on rerun",
+      "passed": true
+    }
+  ],
+  "external_writes": 0,
+  "forecast_target_weeks": 4,
+  "holdout_target_weeks": 4,
+  "network_calls": 0,
+  "status": "passed",
+  "synthetic": true,
+  "total_observed_tickets": 27227,
+  "validation_target_weeks_per_model": 20
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Loopback-only synthetic showcase. Five existing outcomes, no external services or production actions.",
+  "get": {
+    "/api/summary": "{projects:[{id,title,outcome,description,metrics,limits,files:{workbook,readme,code}}]}",
+    "/api/catalogue?status=all|CANDIDATE|REVIEW&q=text": "{total,filtered,rows,metrics}. Rows use prepared_catalogue.csv fields; cap displayed rows at100 and report matched count.",
+    "/api/retail?week=all|1|2|3|4": "{metrics,weekly,rows,definitions}. Recompute selected-period sales/refunds/net/GP from actual CSV records; closing stock is period-end snapshot only.",
+    "/api/forecast": "{metrics,history,holdout,next_four_weeks,validation}. Actual project03 JSON/CSV data.",
+    "/api/invoices?status=all|VALIDATED|REVIEW": "{total,filtered,rows,metrics}. Rows are extracted headers; status validated against allowlist.",
+    "/api/invoices/SYN-INV-0001": "{header,lines,exceptions,pdf_url}. Exact known invoice IDs only.",
+    "/api/code/01|02|03|04|05": "{filename,language,source}. Exact selected source-script allowlist only.",
+    "/api/routing/export?session_id=uuid&kind=tasks|exceptions|events": "Download CSV from the actual in-memory mock-run state. Neutralize spreadsheet formula-leading text. No source changes.",
+    "/files/...": "Explicit approved public showcase files only, with containment/symlink/traversal protection. Never serve account/private launch notes."
+  },
+  "post": {
+    "/api/routing/session": "{} -> {session_id}. Create an isolated in-memory demo session.",
+    "/api/routing/run": "{session_id,scenario:standard|boundaries|duplicate|malformed,stop_after:null|17} -> {session_id,new_outcomes,already_processed,total_processed,tasks,exceptions,events,interrupted,can_resume}. Reuse tested project05 classification rules; persist commits only in process memory. An intentional interruption is an explicit recoverable result, not pretend success. Duplicate/malformed input validation fails before any commit with422 {error,details}; changed input for an established session fails409.",
+    "/api/routing/reset": "{session_id} -> {session_id}. Reset only that disposable in-memory demo session, no real/local source data deletion."
+  },
+  "errors": "JSON {error,details?}; appropriate400/404/409/413/415/422/500. Reject unknown methods/fields/scenarios and invalid IDs; never reveal stack traces, credentials or host paths.",
+  "security_boundary": "127.0.0.1 only; reject non-local Host/Origin and unsupported Content-Type; body size cap. No credentials, cookies, external writes, real messages/approvals/payments. Single process/local demo, not production-ready."
+}

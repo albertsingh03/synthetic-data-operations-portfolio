@@ -1,0 +1,32 @@
+{
+  "added_synthetic_records": 887,
+  "changed_retained_records": 587,
+  "duplicate_sku_groups_held": 1,
+  "duplicate_source_id_groups_held": 1,
+  "exact_record_repeats_removed": 12,
+  "exception_records": 25,
+  "field_change_log_entries": 795,
+  "import_candidates": 963,
+  "issue_counts": {
+    "AMBIGUOUS_CURRENCY": 1,
+    "CONFLICTING_SOURCE_ID": 2,
+    "DUPLICATE_SKU_REVIEW": 2,
+    "MISSING_COST": 1,
+    "MISSING_DESCRIPTION": 6,
+    "MISSING_SKU": 4,
+    "MISSING_SOURCE_ID": 1,
+    "NEGATIVE_COST": 3,
+    "NONPOSITIVE_WEIGHT": 1,
+    "UNKNOWN_CATEGORY": 1,
+    "UNSUPPORTED_CURRENCY": 1,
+    "UNSUPPORTED_WEIGHT_UNIT": 2
+  },
+  "issue_occurrences": 25,
+  "label": "SYNTHETIC DEMONSTRATION - not client work",
+  "original_source_records_reused": 113,
+  "prepared_records": 988,
+  "primary_outcome": "Clean structured product records",
+  "schema_version": "demo-csv-v1",
+  "source_currency": "AUD",
+  "source_records": 1000
+}

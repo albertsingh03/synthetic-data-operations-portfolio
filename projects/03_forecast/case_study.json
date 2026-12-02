@@ -1,0 +1,33 @@
+{
+  "excluded": [
+    "Retail sales dashboard",
+    "Staffing or purchase decisions",
+    "Production scheduling",
+    "Calibrated prediction intervals",
+    "Cloud deployment or live data"
+  ],
+  "included": [
+    "Weekly history CSV",
+    "All model validation and holdout predictions",
+    "Next-four-week point forecasts",
+    "Reproduction script and exact checks"
+  ],
+  "limitations": [
+    "All observations are generated; no client data or client outcome is represented.",
+    "Two synthetic years and a four-week holdout cannot establish robust real-world performance.",
+    "No calibrated prediction intervals, staffing decisions, holiday effects or causal claims.",
+    "Validation selection never uses holdout errors. The subsequent decision to retain a simpler baseline does use the final comparison and is disclosed.",
+    "The held-out comparison is not an unbiased evaluation of the final retention decision.",
+    "Future forecasts use all 104 observations after evaluation; the optional regression comparison refits coefficients. Future accuracy is unknown."
+  ],
+  "method": "Generate 104 weekly counts; select among two baselines and a trend/annual regression using five chronological four-week validation folds, then evaluate once on the final four weeks.",
+  "portfolio_description": "Synthetic demonstration using 104 weekly service-desk counts. Compared two baselines with a simple trend/annual model using chronological validation and a separate holdout. The validation-selected model lost on the holdout, so the primary forecast retains the simpler last-value baseline. This holdout-informed decision has no fresh unbiased evaluation. Includes editable data, both future forecasts, metric calculations and reproducible checks. No client data or real-world accuracy claim.",
+  "portfolio_title": "Weekly demand forecast with baseline and holdout checks",
+  "primary_deliverable": "Four-week forecast review with separate validation and holdout evidence.",
+  "primary_outcome": "Forecast demand",
+  "problem": "Estimate the next four weeks of ticket demand while checking whether a simple model adds value over basic forecasting rules.",
+  "project_number": 3,
+  "result": "Validation selected Trend + annual regression. Its holdout MAE was 23.25 tickets and WAPE 7.18%; last-value naive was better at MAE 13.75 and WAPE 4.25%. The primary forecast retains last-value naive after this comparison. Holdout scores informed that choice and are not an unbiased evaluation of the final policy. No candidate tuning was performed.",
+  "synthetic": true,
+  "title": "Service-desk demand forecasting"
+}

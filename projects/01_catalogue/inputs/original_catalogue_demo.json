@@ -1,0 +1,2356 @@
+{
+  "label": "Synthetic portfolio demonstration; not client work",
+  "raw": [
+    {
+      "source_id": "R001",
+      "sku": " sku-0001 ",
+      "description": "Home item 1",
+      "category": "Home",
+      "cost": "4.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R002",
+      "sku": " sku-0002 ",
+      "description": "Kitchen item 2",
+      "category": "Kitchen",
+      "cost": "4.75",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R003",
+      "sku": " sku-0003 ",
+      "description": "Stationery item 3",
+      "category": "Stationery",
+      "cost": "5.50",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R004",
+      "sku": " sku-0004 ",
+      "description": "Storage item 4",
+      "category": "Storage",
+      "cost": "6.25",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R005",
+      "sku": " sku-0005 ",
+      "description": "Home item 5",
+      "category": "Home",
+      "cost": "7.00",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R006",
+      "sku": " sku-0006 ",
+      "description": "Kitchen item 6",
+      "category": "Kitchen",
+      "cost": "7.75",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R007",
+      "sku": " sku-0007 ",
+      "description": "Stationery item 7",
+      "category": "Stationery",
+      "cost": "8.50",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R008",
+      "sku": " sku-0008 ",
+      "description": "Storage item 8",
+      "category": "Storage",
+      "cost": "9.25",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R009",
+      "sku": " sku-0009 ",
+      "description": "Home item 9",
+      "category": "Home",
+      "cost": "10.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R010",
+      "sku": " sku-0010 ",
+      "description": "Kitchen item 10",
+      "category": "Kitchen",
+      "cost": "10.75",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R011",
+      "sku": "SKU-0011",
+      "description": "Stationery item 11",
+      "category": "Stationery",
+      "cost": "AUD $11.50",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R012",
+      "sku": "SKU-0012",
+      "description": "Storage item 12",
+      "category": "Storage",
+      "cost": "AUD $12.25",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R013",
+      "sku": "SKU-0013",
+      "description": "Home item 13",
+      "category": "Home",
+      "cost": "AUD $13.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R014",
+      "sku": "SKU-0014",
+      "description": "Kitchen item 14",
+      "category": "Kitchen",
+      "cost": "AUD $13.75",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R015",
+      "sku": "SKU-0015",
+      "description": "Stationery item 15",
+      "category": "Stationery",
+      "cost": "AUD $14.50",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R016",
+      "sku": "SKU-0016",
+      "description": "Storage item 16",
+      "category": "Storage",
+      "cost": "AUD $15.25",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R017",
+      "sku": "SKU-0017",
+      "description": "Home item 17",
+      "category": "Home",
+      "cost": "AUD $16.00",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R018",
+      "sku": "SKU-0018",
+      "description": "Kitchen item 18",
+      "category": "Kitchen",
+      "cost": "AUD $4.00",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R019",
+      "sku": "SKU-0019",
+      "description": "Stationery item 19",
+      "category": "Stationery",
+      "cost": "4.75",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R020",
+      "sku": "SKU-0020",
+      "description": "Storage item 20",
+      "category": "Storage",
+      "cost": "5.50",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R021",
+      "sku": "SKU-0021",
+      "description": "Home item 21",
+      "category": "Home",
+      "cost": "6.25",
+      "weight": "400 g"
+    },
+    {
+      "source_id": "R022",
+      "sku": "SKU-0022",
+      "description": "Kitchen item 22",
+      "category": "Kitchen",
+      "cost": "7.00",
+      "weight": "500 g"
+    },
+    {
+      "source_id": "R023",
+      "sku": "SKU-0023",
+      "description": "Stationery item 23",
+      "category": "Stationery",
+      "cost": "7.75",
+      "weight": "600 g"
+    },
+    {
+      "source_id": "R024",
+      "sku": "SKU-0024",
+      "description": "Storage item 24",
+      "category": "Storage",
+      "cost": "8.50",
+      "weight": "700 g"
+    },
+    {
+      "source_id": "R025",
+      "sku": "SKU-0025",
+      "description": "Home item 25",
+      "category": "Home",
+      "cost": "9.25",
+      "weight": "200 g"
+    },
+    {
+      "source_id": "R026",
+      "sku": "SKU-0026",
+      "description": "Kitchen item 26",
+      "category": "Kitchen",
+      "cost": "10.00",
+      "weight": "300 g"
+    },
+    {
+      "source_id": "R027",
+      "sku": "SKU-0027",
+      "description": "Stationery item 27",
+      "category": "Stationery",
+      "cost": "10.75",
+      "weight": "400 g"
+    },
+    {
+      "source_id": "R028",
+      "sku": "SKU-0028",
+      "description": "Storage item 28",
+      "category": "Storage",
+      "cost": "11.50",
+      "weight": "500 g"
+    },
+    {
+      "source_id": "R029",
+      "sku": "SKU-0029",
+      "description": "Home item 29",
+      "category": "Home",
+      "cost": "12.25",
+      "weight": "600 g"
+    },
+    {
+      "source_id": "R030",
+      "sku": "SKU-0030",
+      "description": "Kitchen item 30",
+      "category": "Kitchen",
+      "cost": "13.00",
+      "weight": "700 g"
+    },
+    {
+      "source_id": "R031",
+      "sku": "SKU-0031",
+      "description": "Stationery item 31",
+      "category": " STATIONERY ",
+      "cost": "13.75",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R032",
+      "sku": "SKU-0032",
+      "description": "Storage item 32",
+      "category": " STORAGE ",
+      "cost": "14.50",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R033",
+      "sku": "SKU-0033",
+      "description": "Home item 33",
+      "category": " HOME ",
+      "cost": "15.25",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R034",
+      "sku": "SKU-0034",
+      "description": "Kitchen item 34",
+      "category": " KITCHEN ",
+      "cost": "16.00",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R035",
+      "sku": "SKU-0035",
+      "description": "Stationery item 35",
+      "category": " STATIONERY ",
+      "cost": "4.00",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R036",
+      "sku": "SKU-0036",
+      "description": "Storage item 36",
+      "category": " STORAGE ",
+      "cost": "4.75",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R037",
+      "sku": "SKU-0037",
+      "description": "Home item 37",
+      "category": " HOME ",
+      "cost": "5.50",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R038",
+      "sku": "SKU-0038",
+      "description": "Kitchen item 38",
+      "category": " KITCHEN ",
+      "cost": "6.25",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R039",
+      "sku": "SKU-0039",
+      "description": "Stationery item 39",
+      "category": " STATIONERY ",
+      "cost": "7.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R040",
+      "sku": "SKU-0040",
+      "description": "Storage item 40",
+      "category": " STORAGE ",
+      "cost": "7.75",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R041",
+      "sku": "SKU-0041",
+      "description": "",
+      "category": "Home",
+      "cost": "8.50",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R042",
+      "sku": "SKU-0042",
+      "description": "",
+      "category": "Kitchen",
+      "cost": "9.25",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R043",
+      "sku": "SKU-0043",
+      "description": "",
+      "category": "Stationery",
+      "cost": "10.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R044",
+      "sku": "SKU-0044",
+      "description": "",
+      "category": "Storage",
+      "cost": "10.75",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R045",
+      "sku": "SKU-0045",
+      "description": "",
+      "category": "Home",
+      "cost": "11.50",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R046",
+      "sku": "",
+      "description": "Kitchen item 46",
+      "category": "Kitchen",
+      "cost": "12.25",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R047",
+      "sku": "",
+      "description": "Stationery item 47",
+      "category": "Stationery",
+      "cost": "13.00",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R048",
+      "sku": "",
+      "description": "Storage item 48",
+      "category": "Storage",
+      "cost": "13.75",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R049",
+      "sku": "SKU-0049",
+      "description": "Home item 49",
+      "category": "Home",
+      "cost": "-5.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R050",
+      "sku": "SKU-0050",
+      "description": "Kitchen item 50",
+      "category": "Kitchen",
+      "cost": "-5.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R051",
+      "sku": "SKU-0051",
+      "description": "Stationery item 51",
+      "category": "Stationery",
+      "cost": "16.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R052",
+      "sku": "SKU-0052",
+      "description": "Storage item 52",
+      "category": "Storage",
+      "cost": "4.00",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R053",
+      "sku": "SKU-0053",
+      "description": "Home item 53",
+      "category": "Home",
+      "cost": "4.75",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R054",
+      "sku": "SKU-0054",
+      "description": "Kitchen item 54",
+      "category": "Kitchen",
+      "cost": "5.50",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R055",
+      "sku": "SKU-0055",
+      "description": "Stationery item 55",
+      "category": "Stationery",
+      "cost": "6.25",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R056",
+      "sku": "SKU-0056",
+      "description": "Storage item 56",
+      "category": "Storage",
+      "cost": "7.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R057",
+      "sku": "SKU-0057",
+      "description": "Home item 57",
+      "category": "Home",
+      "cost": "7.75",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R058",
+      "sku": "SKU-0058",
+      "description": "Kitchen item 58",
+      "category": "Kitchen",
+      "cost": "8.50",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R059",
+      "sku": "SKU-0059",
+      "description": "Stationery item 59",
+      "category": "Stationery",
+      "cost": "9.25",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R060",
+      "sku": "SKU-0060",
+      "description": "Storage item 60",
+      "category": "Storage",
+      "cost": "10.00",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R061",
+      "sku": "SKU-0061",
+      "description": "Home item 61",
+      "category": "Home",
+      "cost": "10.75",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R062",
+      "sku": "SKU-0062",
+      "description": "Kitchen item 62",
+      "category": "Kitchen",
+      "cost": "11.50",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R063",
+      "sku": "SKU-0063",
+      "description": "Stationery item 63",
+      "category": "Stationery",
+      "cost": "12.25",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R064",
+      "sku": "SKU-0064",
+      "description": "Storage item 64",
+      "category": "Storage",
+      "cost": "13.00",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R065",
+      "sku": "SKU-0065",
+      "description": "Home item 65",
+      "category": "Home",
+      "cost": "13.75",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R066",
+      "sku": "SKU-0066",
+      "description": "Kitchen item 66",
+      "category": "Kitchen",
+      "cost": "14.50",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R067",
+      "sku": "SKU-0067",
+      "description": "Stationery item 67",
+      "category": "Stationery",
+      "cost": "15.25",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R068",
+      "sku": "SKU-0068",
+      "description": "Storage item 68",
+      "category": "Storage",
+      "cost": "16.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R069",
+      "sku": "SKU-0069",
+      "description": "Home item 69",
+      "category": "Home",
+      "cost": "4.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R070",
+      "sku": "SKU-0070",
+      "description": "Kitchen item 70",
+      "category": "Kitchen",
+      "cost": "4.75",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R071",
+      "sku": "SKU-0071",
+      "description": "Stationery item 71",
+      "category": "Stationery",
+      "cost": "5.50",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R072",
+      "sku": "SKU-0072",
+      "description": "Storage item 72",
+      "category": "Storage",
+      "cost": "6.25",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R073",
+      "sku": "SKU-0073",
+      "description": "Home item 73",
+      "category": "Home",
+      "cost": "7.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R074",
+      "sku": "SKU-0074",
+      "description": "Kitchen item 74",
+      "category": "Kitchen",
+      "cost": "7.75",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R075",
+      "sku": "SKU-0075",
+      "description": "Stationery item 75",
+      "category": "Stationery",
+      "cost": "8.50",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R076",
+      "sku": "SKU-0076",
+      "description": "Storage item 76",
+      "category": "Storage",
+      "cost": "9.25",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R077",
+      "sku": "SKU-0077",
+      "description": "Home item 77",
+      "category": "Home",
+      "cost": "10.00",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R078",
+      "sku": "SKU-0078",
+      "description": "Kitchen item 78",
+      "category": "Kitchen",
+      "cost": "10.75",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R079",
+      "sku": "SKU-0079",
+      "description": "Stationery item 79",
+      "category": "Stationery",
+      "cost": "11.50",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R080",
+      "sku": "SKU-0080",
+      "description": "Storage item 80",
+      "category": "Storage",
+      "cost": "12.25",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R081",
+      "sku": "SKU-0081",
+      "description": "Home item 81",
+      "category": "Home",
+      "cost": "13.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R082",
+      "sku": "SKU-0082",
+      "description": "Kitchen item 82",
+      "category": "Kitchen",
+      "cost": "13.75",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R083",
+      "sku": "SKU-0083",
+      "description": "Stationery item 83",
+      "category": "Stationery",
+      "cost": "14.50",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R084",
+      "sku": "SKU-0084",
+      "description": "Storage item 84",
+      "category": "Storage",
+      "cost": "15.25",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R085",
+      "sku": "SKU-0085",
+      "description": "Home item 85",
+      "category": "Home",
+      "cost": "16.00",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R086",
+      "sku": "SKU-0086",
+      "description": "Kitchen item 86",
+      "category": "Kitchen",
+      "cost": "4.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R087",
+      "sku": "SKU-0087",
+      "description": "Stationery item 87",
+      "category": "Stationery",
+      "cost": "4.75",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R088",
+      "sku": "SKU-0088",
+      "description": "Storage item 88",
+      "category": "Storage",
+      "cost": "5.50",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R089",
+      "sku": "SKU-0089",
+      "description": "Home item 89",
+      "category": "Home",
+      "cost": "6.25",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R090",
+      "sku": "SKU-0090",
+      "description": "Kitchen item 90",
+      "category": "Kitchen",
+      "cost": "7.00",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R091",
+      "sku": "SKU-0091",
+      "description": "Stationery item 91",
+      "category": "Stationery",
+      "cost": "7.75",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R092",
+      "sku": "SKU-0092",
+      "description": "Storage item 92",
+      "category": "Storage",
+      "cost": "8.50",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R093",
+      "sku": "SKU-0093",
+      "description": "Home item 93",
+      "category": "Home",
+      "cost": "9.25",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R094",
+      "sku": "SKU-0094",
+      "description": "Kitchen item 94",
+      "category": "Kitchen",
+      "cost": "10.00",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R095",
+      "sku": "SKU-0095",
+      "description": "Stationery item 95",
+      "category": "Stationery",
+      "cost": "10.75",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R096",
+      "sku": "SKU-0096",
+      "description": "Storage item 96",
+      "category": "Storage",
+      "cost": "11.50",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R097",
+      "sku": "SKU-0097",
+      "description": "Home item 97",
+      "category": "Home",
+      "cost": "12.25",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R098",
+      "sku": "SKU-0098",
+      "description": "Kitchen item 98",
+      "category": "Kitchen",
+      "cost": "13.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R099",
+      "sku": "SKU-0099",
+      "description": "Stationery item 99",
+      "category": "Stationery",
+      "cost": "13.75",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R100",
+      "sku": "SKU-0100",
+      "description": "Storage item 100",
+      "category": "Storage",
+      "cost": "14.50",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R051",
+      "sku": "SKU-0051",
+      "description": "Stationery item 51",
+      "category": "Stationery",
+      "cost": "16.00",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R052",
+      "sku": "SKU-0052",
+      "description": "Storage item 52",
+      "category": "Storage",
+      "cost": "4.00",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R053",
+      "sku": "SKU-0053",
+      "description": "Home item 53",
+      "category": "Home",
+      "cost": "4.75",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R054",
+      "sku": "SKU-0054",
+      "description": "Kitchen item 54",
+      "category": "Kitchen",
+      "cost": "5.50",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R055",
+      "sku": "SKU-0055",
+      "description": "Stationery item 55",
+      "category": "Stationery",
+      "cost": "6.25",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R056",
+      "sku": "SKU-0056",
+      "description": "Storage item 56",
+      "category": "Storage",
+      "cost": "7.00",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R057",
+      "sku": "SKU-0057",
+      "description": "Home item 57",
+      "category": "Home",
+      "cost": "7.75",
+      "weight": "0.4 kg"
+    },
+    {
+      "source_id": "R058",
+      "sku": "SKU-0058",
+      "description": "Kitchen item 58",
+      "category": "Kitchen",
+      "cost": "8.50",
+      "weight": "0.5 kg"
+    },
+    {
+      "source_id": "R059",
+      "sku": "SKU-0059",
+      "description": "Stationery item 59",
+      "category": "Stationery",
+      "cost": "9.25",
+      "weight": "0.6 kg"
+    },
+    {
+      "source_id": "R060",
+      "sku": "SKU-0060",
+      "description": "Storage item 60",
+      "category": "Storage",
+      "cost": "10.00",
+      "weight": "0.7 kg"
+    },
+    {
+      "source_id": "R061",
+      "sku": "SKU-0061",
+      "description": "Home item 61",
+      "category": "Home",
+      "cost": "10.75",
+      "weight": "0.2 kg"
+    },
+    {
+      "source_id": "R062",
+      "sku": "SKU-0062",
+      "description": "Kitchen item 62",
+      "category": "Kitchen",
+      "cost": "11.50",
+      "weight": "0.3 kg"
+    },
+    {
+      "source_id": "R101",
+      "sku": "SKU-0071",
+      "description": "Stationery item 71",
+      "category": "Stationery",
+      "cost": "99.00",
+      "weight": "0.6 kg"
+    }
+  ],
+  "cleaned": [
+    {
+      "source_id": "R001",
+      "sku": "SKU-0001",
+      "description": "Home item 1",
+      "category": "Home",
+      "cost_aud": 4.0,
+      "weight_kg": 0.2,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R002",
+      "sku": "SKU-0002",
+      "description": "Kitchen item 2",
+      "category": "Kitchen",
+      "cost_aud": 4.75,
+      "weight_kg": 0.3,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R003",
+      "sku": "SKU-0003",
+      "description": "Stationery item 3",
+      "category": "Stationery",
+      "cost_aud": 5.5,
+      "weight_kg": 0.4,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R004",
+      "sku": "SKU-0004",
+      "description": "Storage item 4",
+      "category": "Storage",
+      "cost_aud": 6.25,
+      "weight_kg": 0.5,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R005",
+      "sku": "SKU-0005",
+      "description": "Home item 5",
+      "category": "Home",
+      "cost_aud": 7.0,
+      "weight_kg": 0.6,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R006",
+      "sku": "SKU-0006",
+      "description": "Kitchen item 6",
+      "category": "Kitchen",
+      "cost_aud": 7.75,
+      "weight_kg": 0.7,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R007",
+      "sku": "SKU-0007",
+      "description": "Stationery item 7",
+      "category": "Stationery",
+      "cost_aud": 8.5,
+      "weight_kg": 0.2,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R008",
+      "sku": "SKU-0008",
+      "description": "Storage item 8",
+      "category": "Storage",
+      "cost_aud": 9.25,
+      "weight_kg": 0.3,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R009",
+      "sku": "SKU-0009",
+      "description": "Home item 9",
+      "category": "Home",
+      "cost_aud": 10.0,
+      "weight_kg": 0.4,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R010",
+      "sku": "SKU-0010",
+      "description": "Kitchen item 10",
+      "category": "Kitchen",
+      "cost_aud": 10.75,
+      "weight_kg": 0.5,
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R011",
+      "sku": "SKU-0011",
+      "description": "Stationery item 11",
+      "category": "Stationery",
+      "cost_aud": 11.5,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R012",
+      "sku": "SKU-0012",
+      "description": "Storage item 12",
+      "category": "Storage",
+      "cost_aud": 12.25,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R013",
+      "sku": "SKU-0013",
+      "description": "Home item 13",
+      "category": "Home",
+      "cost_aud": 13.0,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R014",
+      "sku": "SKU-0014",
+      "description": "Kitchen item 14",
+      "category": "Kitchen",
+      "cost_aud": 13.75,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R015",
+      "sku": "SKU-0015",
+      "description": "Stationery item 15",
+      "category": "Stationery",
+      "cost_aud": 14.5,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R016",
+      "sku": "SKU-0016",
+      "description": "Storage item 16",
+      "category": "Storage",
+      "cost_aud": 15.25,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R017",
+      "sku": "SKU-0017",
+      "description": "Home item 17",
+      "category": "Home",
+      "cost_aud": 16.0,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R018",
+      "sku": "SKU-0018",
+      "description": "Kitchen item 18",
+      "category": "Kitchen",
+      "cost_aud": 4.0,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R019",
+      "sku": "SKU-0019",
+      "description": "Stationery item 19",
+      "category": "Stationery",
+      "cost_aud": 4.75,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R020",
+      "sku": "SKU-0020",
+      "description": "Storage item 20",
+      "category": "Storage",
+      "cost_aud": 5.5,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R021",
+      "sku": "SKU-0021",
+      "description": "Home item 21",
+      "category": "Home",
+      "cost_aud": 6.25,
+      "weight_kg": 0.4,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R022",
+      "sku": "SKU-0022",
+      "description": "Kitchen item 22",
+      "category": "Kitchen",
+      "cost_aud": 7.0,
+      "weight_kg": 0.5,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R023",
+      "sku": "SKU-0023",
+      "description": "Stationery item 23",
+      "category": "Stationery",
+      "cost_aud": 7.75,
+      "weight_kg": 0.6,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R024",
+      "sku": "SKU-0024",
+      "description": "Storage item 24",
+      "category": "Storage",
+      "cost_aud": 8.5,
+      "weight_kg": 0.7,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R025",
+      "sku": "SKU-0025",
+      "description": "Home item 25",
+      "category": "Home",
+      "cost_aud": 9.25,
+      "weight_kg": 0.2,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R026",
+      "sku": "SKU-0026",
+      "description": "Kitchen item 26",
+      "category": "Kitchen",
+      "cost_aud": 10.0,
+      "weight_kg": 0.3,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R027",
+      "sku": "SKU-0027",
+      "description": "Stationery item 27",
+      "category": "Stationery",
+      "cost_aud": 10.75,
+      "weight_kg": 0.4,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R028",
+      "sku": "SKU-0028",
+      "description": "Storage item 28",
+      "category": "Storage",
+      "cost_aud": 11.5,
+      "weight_kg": 0.5,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R029",
+      "sku": "SKU-0029",
+      "description": "Home item 29",
+      "category": "Home",
+      "cost_aud": 12.25,
+      "weight_kg": 0.6,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R030",
+      "sku": "SKU-0030",
+      "description": "Kitchen item 30",
+      "category": "Kitchen",
+      "cost_aud": 13.0,
+      "weight_kg": 0.7,
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R031",
+      "sku": "SKU-0031",
+      "description": "Stationery item 31",
+      "category": "Stationery",
+      "cost_aud": 13.75,
+      "weight_kg": 0.2,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R032",
+      "sku": "SKU-0032",
+      "description": "Storage item 32",
+      "category": "Storage",
+      "cost_aud": 14.5,
+      "weight_kg": 0.3,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R033",
+      "sku": "SKU-0033",
+      "description": "Home item 33",
+      "category": "Home",
+      "cost_aud": 15.25,
+      "weight_kg": 0.4,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R034",
+      "sku": "SKU-0034",
+      "description": "Kitchen item 34",
+      "category": "Kitchen",
+      "cost_aud": 16.0,
+      "weight_kg": 0.5,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R035",
+      "sku": "SKU-0035",
+      "description": "Stationery item 35",
+      "category": "Stationery",
+      "cost_aud": 4.0,
+      "weight_kg": 0.6,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R036",
+      "sku": "SKU-0036",
+      "description": "Storage item 36",
+      "category": "Storage",
+      "cost_aud": 4.75,
+      "weight_kg": 0.7,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R037",
+      "sku": "SKU-0037",
+      "description": "Home item 37",
+      "category": "Home",
+      "cost_aud": 5.5,
+      "weight_kg": 0.2,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R038",
+      "sku": "SKU-0038",
+      "description": "Kitchen item 38",
+      "category": "Kitchen",
+      "cost_aud": 6.25,
+      "weight_kg": 0.3,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R039",
+      "sku": "SKU-0039",
+      "description": "Stationery item 39",
+      "category": "Stationery",
+      "cost_aud": 7.0,
+      "weight_kg": 0.4,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R040",
+      "sku": "SKU-0040",
+      "description": "Storage item 40",
+      "category": "Storage",
+      "cost_aud": 7.75,
+      "weight_kg": 0.5,
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R041",
+      "sku": "SKU-0041",
+      "description": "",
+      "category": "Home",
+      "cost_aud": 8.5,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R042",
+      "sku": "SKU-0042",
+      "description": "",
+      "category": "Kitchen",
+      "cost_aud": 9.25,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R043",
+      "sku": "SKU-0043",
+      "description": "",
+      "category": "Stationery",
+      "cost_aud": 10.0,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R044",
+      "sku": "SKU-0044",
+      "description": "",
+      "category": "Storage",
+      "cost_aud": 10.75,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R045",
+      "sku": "SKU-0045",
+      "description": "",
+      "category": "Home",
+      "cost_aud": 11.5,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R046",
+      "sku": "",
+      "description": "Kitchen item 46",
+      "category": "Kitchen",
+      "cost_aud": 12.25,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R047",
+      "sku": "",
+      "description": "Stationery item 47",
+      "category": "Stationery",
+      "cost_aud": 13.0,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R048",
+      "sku": "",
+      "description": "Storage item 48",
+      "category": "Storage",
+      "cost_aud": 13.75,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R049",
+      "sku": "SKU-0049",
+      "description": "Home item 49",
+      "category": "Home",
+      "cost_aud": -5.0,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": [
+        "Negative cost - confirm with owner"
+      ]
+    },
+    {
+      "source_id": "R050",
+      "sku": "SKU-0050",
+      "description": "Kitchen item 50",
+      "category": "Kitchen",
+      "cost_aud": -5.0,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": [
+        "Negative cost - confirm with owner"
+      ]
+    },
+    {
+      "source_id": "R051",
+      "sku": "SKU-0051",
+      "description": "Stationery item 51",
+      "category": "Stationery",
+      "cost_aud": 16.0,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R052",
+      "sku": "SKU-0052",
+      "description": "Storage item 52",
+      "category": "Storage",
+      "cost_aud": 4.0,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R053",
+      "sku": "SKU-0053",
+      "description": "Home item 53",
+      "category": "Home",
+      "cost_aud": 4.75,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R054",
+      "sku": "SKU-0054",
+      "description": "Kitchen item 54",
+      "category": "Kitchen",
+      "cost_aud": 5.5,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R055",
+      "sku": "SKU-0055",
+      "description": "Stationery item 55",
+      "category": "Stationery",
+      "cost_aud": 6.25,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R056",
+      "sku": "SKU-0056",
+      "description": "Storage item 56",
+      "category": "Storage",
+      "cost_aud": 7.0,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R057",
+      "sku": "SKU-0057",
+      "description": "Home item 57",
+      "category": "Home",
+      "cost_aud": 7.75,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R058",
+      "sku": "SKU-0058",
+      "description": "Kitchen item 58",
+      "category": "Kitchen",
+      "cost_aud": 8.5,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R059",
+      "sku": "SKU-0059",
+      "description": "Stationery item 59",
+      "category": "Stationery",
+      "cost_aud": 9.25,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R060",
+      "sku": "SKU-0060",
+      "description": "Storage item 60",
+      "category": "Storage",
+      "cost_aud": 10.0,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R061",
+      "sku": "SKU-0061",
+      "description": "Home item 61",
+      "category": "Home",
+      "cost_aud": 10.75,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R062",
+      "sku": "SKU-0062",
+      "description": "Kitchen item 62",
+      "category": "Kitchen",
+      "cost_aud": 11.5,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R063",
+      "sku": "SKU-0063",
+      "description": "Stationery item 63",
+      "category": "Stationery",
+      "cost_aud": 12.25,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R064",
+      "sku": "SKU-0064",
+      "description": "Storage item 64",
+      "category": "Storage",
+      "cost_aud": 13.0,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R065",
+      "sku": "SKU-0065",
+      "description": "Home item 65",
+      "category": "Home",
+      "cost_aud": 13.75,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R066",
+      "sku": "SKU-0066",
+      "description": "Kitchen item 66",
+      "category": "Kitchen",
+      "cost_aud": 14.5,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R067",
+      "sku": "SKU-0067",
+      "description": "Stationery item 67",
+      "category": "Stationery",
+      "cost_aud": 15.25,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R068",
+      "sku": "SKU-0068",
+      "description": "Storage item 68",
+      "category": "Storage",
+      "cost_aud": 16.0,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R069",
+      "sku": "SKU-0069",
+      "description": "Home item 69",
+      "category": "Home",
+      "cost_aud": 4.0,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R070",
+      "sku": "SKU-0070",
+      "description": "Kitchen item 70",
+      "category": "Kitchen",
+      "cost_aud": 4.75,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R071",
+      "sku": "SKU-0071",
+      "description": "Stationery item 71",
+      "category": "Stationery",
+      "cost_aud": 5.5,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": [
+        "Conflicting duplicate SKU - retained for review"
+      ]
+    },
+    {
+      "source_id": "R072",
+      "sku": "SKU-0072",
+      "description": "Storage item 72",
+      "category": "Storage",
+      "cost_aud": 6.25,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R073",
+      "sku": "SKU-0073",
+      "description": "Home item 73",
+      "category": "Home",
+      "cost_aud": 7.0,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R074",
+      "sku": "SKU-0074",
+      "description": "Kitchen item 74",
+      "category": "Kitchen",
+      "cost_aud": 7.75,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R075",
+      "sku": "SKU-0075",
+      "description": "Stationery item 75",
+      "category": "Stationery",
+      "cost_aud": 8.5,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R076",
+      "sku": "SKU-0076",
+      "description": "Storage item 76",
+      "category": "Storage",
+      "cost_aud": 9.25,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R077",
+      "sku": "SKU-0077",
+      "description": "Home item 77",
+      "category": "Home",
+      "cost_aud": 10.0,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R078",
+      "sku": "SKU-0078",
+      "description": "Kitchen item 78",
+      "category": "Kitchen",
+      "cost_aud": 10.75,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R079",
+      "sku": "SKU-0079",
+      "description": "Stationery item 79",
+      "category": "Stationery",
+      "cost_aud": 11.5,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R080",
+      "sku": "SKU-0080",
+      "description": "Storage item 80",
+      "category": "Storage",
+      "cost_aud": 12.25,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R081",
+      "sku": "SKU-0081",
+      "description": "Home item 81",
+      "category": "Home",
+      "cost_aud": 13.0,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R082",
+      "sku": "SKU-0082",
+      "description": "Kitchen item 82",
+      "category": "Kitchen",
+      "cost_aud": 13.75,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R083",
+      "sku": "SKU-0083",
+      "description": "Stationery item 83",
+      "category": "Stationery",
+      "cost_aud": 14.5,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R084",
+      "sku": "SKU-0084",
+      "description": "Storage item 84",
+      "category": "Storage",
+      "cost_aud": 15.25,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R085",
+      "sku": "SKU-0085",
+      "description": "Home item 85",
+      "category": "Home",
+      "cost_aud": 16.0,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R086",
+      "sku": "SKU-0086",
+      "description": "Kitchen item 86",
+      "category": "Kitchen",
+      "cost_aud": 4.0,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R087",
+      "sku": "SKU-0087",
+      "description": "Stationery item 87",
+      "category": "Stationery",
+      "cost_aud": 4.75,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R088",
+      "sku": "SKU-0088",
+      "description": "Storage item 88",
+      "category": "Storage",
+      "cost_aud": 5.5,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R089",
+      "sku": "SKU-0089",
+      "description": "Home item 89",
+      "category": "Home",
+      "cost_aud": 6.25,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R090",
+      "sku": "SKU-0090",
+      "description": "Kitchen item 90",
+      "category": "Kitchen",
+      "cost_aud": 7.0,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R091",
+      "sku": "SKU-0091",
+      "description": "Stationery item 91",
+      "category": "Stationery",
+      "cost_aud": 7.75,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R092",
+      "sku": "SKU-0092",
+      "description": "Storage item 92",
+      "category": "Storage",
+      "cost_aud": 8.5,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R093",
+      "sku": "SKU-0093",
+      "description": "Home item 93",
+      "category": "Home",
+      "cost_aud": 9.25,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R094",
+      "sku": "SKU-0094",
+      "description": "Kitchen item 94",
+      "category": "Kitchen",
+      "cost_aud": 10.0,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R095",
+      "sku": "SKU-0095",
+      "description": "Stationery item 95",
+      "category": "Stationery",
+      "cost_aud": 10.75,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R096",
+      "sku": "SKU-0096",
+      "description": "Storage item 96",
+      "category": "Storage",
+      "cost_aud": 11.5,
+      "weight_kg": 0.7,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R097",
+      "sku": "SKU-0097",
+      "description": "Home item 97",
+      "category": "Home",
+      "cost_aud": 12.25,
+      "weight_kg": 0.2,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R098",
+      "sku": "SKU-0098",
+      "description": "Kitchen item 98",
+      "category": "Kitchen",
+      "cost_aud": 13.0,
+      "weight_kg": 0.3,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R099",
+      "sku": "SKU-0099",
+      "description": "Stationery item 99",
+      "category": "Stationery",
+      "cost_aud": 13.75,
+      "weight_kg": 0.4,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R100",
+      "sku": "SKU-0100",
+      "description": "Storage item 100",
+      "category": "Storage",
+      "cost_aud": 14.5,
+      "weight_kg": 0.5,
+      "changes": [],
+      "issues": []
+    },
+    {
+      "source_id": "R101",
+      "sku": "SKU-0071",
+      "description": "Stationery item 71",
+      "category": "Stationery",
+      "cost_aud": 99.0,
+      "weight_kg": 0.6,
+      "changes": [],
+      "issues": [
+        "Conflicting duplicate SKU - retained for review"
+      ]
+    }
+  ],
+  "change_log": [
+    {
+      "source_id": "R051",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R052",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R053",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R054",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R055",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R056",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R057",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R058",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R059",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R060",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R061",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R062",
+      "action": "remove exact repeated source record"
+    },
+    {
+      "source_id": "R001",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R002",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R003",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R004",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R005",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R006",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R007",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R008",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R009",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R010",
+      "changes": [
+        "trim and uppercase SKU"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R021",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R022",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R023",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R024",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R025",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R026",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R027",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R028",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R029",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R030",
+      "changes": [
+        "convert grams to kilograms"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R031",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R032",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R033",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R034",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R035",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R036",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R037",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R038",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R039",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R040",
+      "changes": [
+        "standardize category"
+      ],
+      "issues": []
+    },
+    {
+      "source_id": "R041",
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R042",
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R043",
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R044",
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R045",
+      "changes": [],
+      "issues": [
+        "Missing description"
+      ]
+    },
+    {
+      "source_id": "R046",
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R047",
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R048",
+      "changes": [],
+      "issues": [
+        "Missing SKU"
+      ]
+    },
+    {
+      "source_id": "R049",
+      "changes": [],
+      "issues": [
+        "Negative cost - confirm with owner"
+      ]
+    },
+    {
+      "source_id": "R050",
+      "changes": [],
+      "issues": [
+        "Negative cost - confirm with owner"
+      ]
+    },
+    {
+      "source_id": "R071",
+      "changes": [],
+      "issues": [
+        "Conflicting duplicate SKU - retained for review"
+      ]
+    },
+    {
+      "source_id": "R101",
+      "changes": [],
+      "issues": [
+        "Conflicting duplicate SKU - retained for review"
+      ]
+    }
+  ],
+  "checks": {
+    "raw_records": 113,
+    "exact_repeats_removed": 12,
+    "retained_records": 101,
+    "flagged_records": 12,
+    "usable_records_pending_review": 89
+  }
+}

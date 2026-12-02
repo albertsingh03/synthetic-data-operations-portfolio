@@ -1,0 +1,20 @@
+{
+  "demo": "SYNTHETIC",
+  "result": "PASS",
+  "checks_passed": 12,
+  "checks": [
+    "30 expected source PDFs, no extra/missing filenames",
+    "30 unique invoice IDs and 90 unique invoice/line keys",
+    "240/240 exact raw header-field comparisons against known ground truth",
+    "540/540 exact raw line-field comparisons against known ground truth",
+    "4/4 seeded exception IDs and codes reproduced; no additional exceptions",
+    "90/90 line quantity x unit price calculations reconcile using Decimal",
+    "30/30 invoice subtotals reconcile to extracted line totals",
+    "28/29 eligible invoice totals reconcile; one mismatch flagged, one nonnumeric tax unavailable",
+    "26 validated invoices independently reconcile subtotal + tax to total",
+    "Second extraction is identical without regeneration",
+    "Independent regenerated sample PDF is byte-identical",
+    "All source PDFs include an explicit synthetic label and extractable text"
+  ],
+  "unsupported": "OCR, scanned images, handwriting, unseen layouts, accounting validation and payment decisions are not implemented"
+}

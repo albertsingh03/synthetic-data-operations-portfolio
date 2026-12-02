@@ -1,0 +1,46 @@
+{
+  "bands": [
+    {
+      "band_id": "LEAD",
+      "maximum_cents_inclusive": 50000,
+      "role": "team_lead"
+    },
+    {
+      "band_id": "MANAGER",
+      "maximum_cents_inclusive": 200000,
+      "role": "manager"
+    },
+    {
+      "band_id": "DIRECTOR",
+      "maximum_cents_inclusive": null,
+      "role": "director"
+    }
+  ],
+  "currency": "USD",
+  "description": "Fictional demonstration rules. These tasks request MOCK review; they never approve or purchase anything.",
+  "missing_owner_action": "EXCEPTION_QUEUE",
+  "owners_by_department": {
+    "Facilities": {
+      "director": "MOCK-FAC-DIRECTOR",
+      "manager": "MOCK-FAC-MANAGER",
+      "team_lead": "MOCK-FAC-TEAM_LEAD"
+    },
+    "IT": {
+      "director": "MOCK-IT-DIRECTOR",
+      "manager": "MOCK-IT-MANAGER",
+      "team_lead": "MOCK-IT-TEAM_LEAD"
+    },
+    "Operations": {
+      "director": "MOCK-OPS-DIRECTOR",
+      "manager": "MOCK-OPS-MANAGER",
+      "team_lead": "MOCK-OPS-TEAM_LEAD"
+    },
+    "Research": {
+      "director": null,
+      "manager": null,
+      "team_lead": null
+    }
+  },
+  "policy_version": "mock-policy-v1",
+  "simulation_only": true
+}

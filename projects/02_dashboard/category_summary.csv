@@ -1,0 +1,5 @@
+category,sale_transactions,gross_units,returned_units,net_units_sold,gross_sales_aud,refunds_aud,net_revenue_aud,gross_cogs_aud,cost_reversal_aud,net_cogs_aud,gross_profit_aud,gross_margin_fraction,synthetic
+Home,52,130,2,128,2060.00,34.00,2026.00,1236.00,20.40,1215.60,810.40,0.4,TRUE
+Kitchen,52,130,3,127,2385.00,53.50,2331.50,1431.00,32.10,1398.90,932.60,0.4,TRUE
+Stationery,48,120,2,118,2540.00,44.00,2496.00,1524.00,26.40,1497.60,998.40,0.4,TRUE
+Storage,48,120,1,119,2840.00,29.50,2810.50,1704.00,17.70,1686.30,1124.20,0.4,TRUE
